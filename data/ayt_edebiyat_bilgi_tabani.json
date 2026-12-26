@@ -1,0 +1,755 @@
+[
+  {
+    "id": "giris_01",
+    "ana_baslik": "Güzel Sanatlar ve Edebiyat",
+    "alt_baslik": "Güzel Sanatların Sınıflandırılması ve Edebiyatın Yeri",
+    "konu_ozeti": "Güzel sanatlar insanda estetik zevk ve heyecan uyandıran yaratıcı etkinliklerdir; kullandıkları malzemeye göre işitsel (fonetik), görsel (plastik) ve dramatik (ritmik) olmak üzere üç ana gruba ayrılır. Edebiyat, malzemesi dil (söz ve yazı) olan işitsel (fonetik) bir güzel sanat dalıdır. Edebî eserler kurmacaya dayanır, özgün ve özneldir, yaratıcı imgelem gücünden beslenir ve dili estetik (sanatsal) işleviyle kullanır. Bilim nesnel gerçekliği kanıtlarıyla incelerken edebiyat insan gerçeğini sezgi, hayal ve duygu yoluyla yeniden kurar. Edebiyatın en sıkı ilişki içinde olduğu bilim dalları tarih, sosyoloji, psikoloji ve felsefedir. Ayrıca metinlerde dilin göndergesel, heyecana bağlı, alıcıyı harekete geçirme, kanalı kontrol, dil ötesi ve sanatsal (şiirsel) işlevlerinden yararlanılır.",
+    "anahtar_yazar_eser": [
+      "Fonetik (İşitsel) Sanatlar - Edebiyat ve Müzik (malzemesi ses ve söz olan sanatlar)",
+      "Plastik (Görsel) Sanatlar - Resim, Heykel, Mimari, Hat, Ebru (malzemesi madde ve renk olan sanatlar)",
+      "Ritmik (Dramatik) Sanatlar - Tiyatro, Sinema, Opera, Bale, Dans (malzemesi eylem ve hareket olan sanatlar)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Edebiyatın diğer güzel sanat dallarından en temel farkı malzemesinin dil olmasıdır.",
+      "İletişimde şairin/yazarın dili özgün ve imgeli kullanması 'sanatsal (şiirsel) işlev' olarak adlandırılır.",
+      "Bilgilendirici metinlerde ise dil ağırlıklı olarak 'göndergesel işlev' ile kullanılır.",
+      "Edebî metinler her okunduğunda farklı yorumlara açıkken bilimsel metinler tek ve net bir anlam taşır."
+    ]
+  },
+  {
+    "id": "giris_02",
+    "ana_baslik": "Güzel Sanatlar ve Edebiyat",
+    "alt_baslik": "Öğretici, Coşku ve Heyecanı Dile Getiren, Olay Çevresinde Gelişen Metinler",
+    "konu_ozeti": "Metinler yazılış amaçlarına ve dilin kullanımına göre 'öğretici metinler' ve 'sanatsal (edebî) metinler' olmak üzere ikiye ayrılır. Öğretici metinler bilgi vermek, düşündürmek veya yönlendirmek amacıyla yazılır; gerçeklik olduğu gibi aktarılır ve dil göndergesel işlevdedir. Tarihî metinler, felsefi metinler, bilimsel metinler ile gazete çevresinde gelişen türler (makale, deneme, fıkra, sohbet, eleştiri, röportaj, haber yazısı, mülakat) ve kişisel hayatı konu alan türler (anı, günlük, gezi yazısı, biyografi, otobiyografi, mektup) bu gruptadır. Sanatsal metinler ise iki alt kola ayrılır: 'Coşku ve heyecanı dile getiren metinler' şiirdir. 'Olay çevresinde gelişen metinler' ise anlatmaya bağlı (destan, masal, fabl, halk hikâyesi, mesnevi, manzum hikâye, hikâye, roman) ve göstermeye bağlı (tiyatro: trajedi, komedi, dram; geleneksel Türk tiyatrosu) olarak sınıflandırılır.",
+    "anahtar_yazar_eser": [
+      "Anlatmaya Bağlı Metinler - Roman, Hikâye, Masal, Fabl, Destan, Mesnevi, Halk Hikâyesi (olay, kişi, yer, zaman unsurlarına dayanır)",
+      "Göstermeye Bağlı Metinler - Karagöz, Orta Oyunu, Meddah, Köy Seyirlik, Trajedi, Komedi, Dram (sahnede canlandırmaya dayanır)",
+      "Gazete Çevresinde Gelişenler - Makale, Deneme, Fıkra, Sohbet, Eleştiri, Mülakat, Röportaj (düşünsel ve toplumsal konulu öğretici türler)",
+      "Kişisel Hayatı Konu Alanlar - Anı, Günlük, Gezi Yazısı, Biyografi, Otobiyografi, Mektup (yaşam ve gözlem temelli öğretici türler)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Makale nesnel ve kanıtlayıcıdır; deneme ise yazarın kanıtlama kaygısı gütmeden 'ben' diliyle yazdığı kişisel görüştür.",
+      "Sohbette (söyleşi) yazar okurla konuşuyormuş gibi samimi bir üslup ve soru-cevap tekniği kullanır.",
+      "Fıkra (köşe yazısı) güncel olayları kanıtlama zorunluluğu olmadan yorumlayan kısa gazete yazısıdır.",
+      "Anı yaşanmış olayların üzerinden zaman geçtikten sonra yazılmasıyla, günü gününe tarih atılarak yazılan günlükten ayrılır."
+    ]
+  },
+  {
+    "id": "siir_01",
+    "ana_baslik": "Şiir Bilgisi",
+    "alt_baslik": "Nazım Birimi ve Ölçü (Vezin) Türleri",
+    "konu_ozeti": "Nazım birimi, şiirde anlam bütünlüğü oluşturan ve dizelerin kümeleniş biçimini belirleyen en küçük yapı birimidir; Türk şiirinde dize (mısra), beyit (ikilik), dörtlük ve bent (üç ve daha fazla dizeden oluşan küme) olarak görülür. Ölçü (vezin), dizelerdeki ahengi sağlayan ritim düzenidir ve üç türü vardır: Hece ölçüsü, aruz ölçüsü ve serbest ölçü. Millî ölçümüz olan hece ölçüsü dizelerdeki hece sayılarının eşitliğine dayanır ve nefes alma yerleri olan duraklarla (örneğin 7'lide 4+3, 8'lide 4+4, 11'lide 6+5 veya 4+4+3) desteklenir. Duraklar hiçbir zaman kelimenin ortasından bölünmez. Aruz ölçüsü hecelerin açıklık (kısa, ünlüyle biten) ve kapalılık (uzun, ünsüzle veya uzun ünlüyle biten) değerlerinin eşitliğine dayanır; Türk edebiyatına Arap edebiyatından İran edebiyatı aracılığıyla geçmiştir. Serbest ölçüde ise hece sayısı ya da açıklık-kapalılık zorunluluğu yoktur; ahenk vurgu, tonlama ve sözcük tekrarlarıyla sağlanır.",
+    "anahtar_yazar_eser": [
+      "Hece Ölçüsü - İslamiyet Öncesi, Halk Edebiyatı, Millî Edebiyat, Beş Hececiler (millî ve yerli ölçü)",
+      "Aruz Ölçüsü - Geçiş Dönemi, Divan, Tanzimat, Servetifünun, Fecriati (tef'ile ve kalıp düzenine dayalı ölçü)",
+      "Serbest Ölçü - Nazım Hikmet, Garipçiler, İkinci Yeniciler (Cumhuriyet döneminde yaygınlaşan kalıpsız ölçü)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Divan şiirinde beyit, Halk şiirinde dörtlük temel nazım birimidir.",
+      "Aruzda kısa heceyi ölçü gereği uzatmaya 'imale', uzun heceyi kısaltmaya 'zihaf', ünsüzle biten kelimeyi ünlüyle başlayan sonraki kelimeye bağlamaya 'ulama (vasl)' denir.",
+      "Aruzda son heceler ölçü ne olursa olsun her zaman kapalı (uzun) kabul edilir.",
+      "Hece ölçüsünün duraklı sayılabilmesi için durakların sözcük sonlarına denk gelmesi şarttır."
+    ]
+  },
+  {
+    "id": "siir_02",
+    "ana_baslik": "Şiir Bilgisi",
+    "alt_baslik": "Kafiye (Uyak), Redif ve Kafiye Düzeni",
+    "konu_ozeti": "Dize sonlarında yazılışları, okunuşları, görevleri ve anlamları aynı olan ek ya da sözcük tekrarlarına redif denir. Redif ayrıldıktan sonra kalan ve görevleri farklı olan ses benzerliklerine ise kafiye (uyak) adı verilir. Kafiye ses benzerliğinin niceliğine göre tek ses benzerliğiyle yarım, iki ses benzerliğiyle tam, üç ve daha fazla ses benzerliğiyle zengin kafiye olarak sınıflandırılır. Bir sözcüğün diğer bir sözcüğün içinde aynen yer almasına tunç kafiye, yazılışları ve okunuşları aynı fakat anlamları farklı sözcüklerle kurulan kafiyeye ise cinaslı kafiye denir. Kafiye örgüsü (düzeni) dizelerin son seslerinin şematize edilmesidir: düz (aaab, aaaa, aabb), çapraz (abab), sarma/sarmal (abba), örüşük (aba bcb cdc) ve mani tipi (aaxa).",
+    "anahtar_yazar_eser": [
+      "Düz Uyak - aaaa, aaab, aabb (koşma, destan ve mesnevilerde yaygın)",
+      "Çapraz Uyak - abab (Batı etkisindeki şiirde ve koşmaların ilk dörtlüğünde sık)",
+      "Sarma (Sarmal) Uyak - abba (dış dizelerle iç dizelerin kendi arasında uyaklanması)",
+      "Mani Tipi Uyak - aaxa (üçüncü dizenin serbest bırakıldığı karakteristik düzen)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Redif bulunurken eklerin sadece yazılışına değil, dil bilgisel görevine ve anlam eşitliğine dikkat edilir.",
+      "Yarım kafiye Halk şiirinde, tam ve zengin kafiye Divan ve Batı etkisindeki Türk şiirinde daha sık kullanılır.",
+      "Uzun ünlüler (â, î, û) zengin kafiye hesabında iki ses değeri taşıyabilir.",
+      "Şiirde aynı dizede tekrarlanan ünsüzlere 'aliterasyon', ünlülere 'asonans' denir."
+    ]
+  },
+  {
+    "id": "siir_03",
+    "ana_baslik": "Şiir Bilgisi",
+    "alt_baslik": "Şiir Türleri",
+    "konu_ozeti": "Şiirler işledikleri konulara ve uyandırdıkları duygulara göre altı ana türe ayrılır. Lirik şiir; aşk, özlem, ayrılık, hüzün ve gurbet gibi kişisel duyguların içten ve coşkulu bir dille anlatıldığı türdür. Epik şiir; savaş, kahramanlık, yiğitlik ve tarihî zaferleri coşkulu bir üslupla ele alır. Didaktik şiir; bilgi vermek, öğüt sunmak veya ahlaki bir ders çıkarmak amacıyla yazılan öğretici şiirdir. Pastoral şiir; doğa güzelliklerini, kır ve çoban hayatını, yayla kültürünü yansıtır ve 'idil' (şairin ağzından doğa) ile 'eglog' (çobanların karşılıklı konuşması) olarak ikiye ayrılır. Satirik şiir; toplumsal aksaklıkları veya kişi zaaflarını iğneleyici, alaycı bir dille eleştiren şiirdir. Dramatik şiir ise tiyatro eserlerinde karşılıklı konuşma ve eyleme dayalı olarak yazılan manzum türdür.",
+    "anahtar_yazar_eser": [
+      "Lirik Şiir - Fuzuli, Karacaoğlan, Yahya Kemal (duygu ve içtenlik odaklı)",
+      "Epik Şiir - Köroğlu, Dadaloğlu, Fazıl Hüsnü Dağlarca (kahramanlık ve destansı anlatım)",
+      "Satirik Şiir - Nef'i'de hicviye, Seyrani'de taşlama, Ziya Paşa'da yergi (eleştirel anlatım)",
+      "Didaktik Şiir - Yusuf Has Hacip, Nabi, Mehmet Akif Ersoy (öğüt ve düşünce odaklı)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Satirik şiirin Halk edebiyatındaki karşılığı 'taşlama', Divan edebiyatındaki karşılığı 'hicviye'dir.",
+      "Koçaklamalar epik, güzellemeler ve ağıtlar ise ağırlıklı olarak lirik şiir örneğidir.",
+      "Pastoral şiirlerde duygu yoğunluğu bulunsa da temel eksen kır yaşamı ve çoban/doğa tasviridir.",
+      "Fabl ve manzum öğüt metinleri didaktik şiir kategorisinde değerlendirilir."
+    ]
+  },
+  {
+    "id": "siir_04",
+    "ana_baslik": "Şiir Bilgisi",
+    "alt_baslik": "Edebî Sanatlar (Söz Sanatları)",
+    "konu_ozeti": "Edebî sanatlar, anlatıma güç, derinlik ve estetik boyut katmak için sözcüklerin gerçek anlamları dışında ya da ses-anlam ilişkilerinden yararlanılarak kullanılmasıdır. Teşbih (benzetme) dört temel ögeyle (benzeyen, benzetilen, benzetme yönü, benzetme edatı) kurulur; yalnızca benzeyen ve benzetilen varsa 'teşbih-i beliğ' (güzel benzetme) adını alır. İstiarede (eğretileme) benzetmenin temel ögelerinden sadece biri söylenir; sadece benzetilen varsa açık, sadece benzeyen varsa kapalı istiare olur. Kinaye, bir sözün hem gerçek hem mecaz anlama gelecek biçimde kullanılması ama asıl kastın mecaz olmasıdır. Tevriyede ise bir sözcüğün iki gerçek anlamı birden kastedilir. Mecaz-ı mürselde (ad aktarması) benzetme amacı gütmeksizin parça-bütün, iç-dış, yazar-eser ilişkisi kurulur.",
+    "anahtar_yazar_eser": [
+      "Hüsn-i Talil - Bir olayı gerçek nedeni dışında daha güzel veya hayali bir nedene bağlama",
+      "Tecahül-i Arif - Bilinen bir gerçeği nükte amacıyla bilmezden gelme",
+      "Telmih - Herkesçe bilinen tarihî bir olaya, kişiye veya efsaneye gönderme yapma",
+      "Tariz - Bir sözü tam tersi anlamı kastedecek şekilde iğneleyici olarak söyleme"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Açık istiarede benzeyen söylenmez, kapalı istiarede ise benzetilen söylenmez (kişileştirme genellikle kapalı istiare içerir).",
+      "Kinayede gerçek+mecaz anlam birlikte bulunur (asıl kastedilen mecazdır); tevriyede iki farklı gerçek anlam vardır.",
+      "İnsana özgü özelliklerin cansız varlıklara verilmesine 'teşhis' (kişileştirme), bunların konuşturulmasına 'intak' denir.",
+      "Cinas sesdeşlikten, tezat zıt kavramların bir aradalığından, tenasüp ise anlamca ilişkili sözcüklerin bir arada kullanımından doğar."
+    ]
+  },
+  {
+    "id": "islam_oncesi_01",
+    "ana_baslik": "İslamiyet Öncesi Türk Edebiyatı",
+    "alt_baslik": "Sözlü Dönem (Koşuk, Sagu, Sav, Destanlar)",
+    "konu_ozeti": "İslamiyet öncesi sözlü dönem ürünleri, yabancı etkilerden uzak, sade ve arı bir Türkçeyle oluşturulmuştur; nazım birimi dörtlük, ölçü ise hece ölçüsüdür (özellikle 7'li, 8'li ve 11'li kalıplar). Şiirler kopuz eşliğinde şaman, kam, baksı ve ozan adı verilen kişilerce 'sığır' (av), 'şölen' (ziyafet) ve 'yuğ' (yas) törenlerinde söylenmiştir. Koşuk; aşk, doğa ve yiğitlik temalarını işler ve aaab, cccb düzeniyle uyaklanır. Sagu; sevilen veya önemli kişilerin ölümünden duyulan üzüntüyü dile getirir. Sav; günümüz atasözlerinin ilk örnekleridir. Destanlar ise milletlerin hayatını derinden etkileyen göç, savaş, kıtlık ve kahramanlık gibi olayların olağanüstü ögelerle süslenip kuşaktan kuşağa aktarılmasıyla oluşan anonim ürünlerdir.",
+    "anahtar_yazar_eser": [
+      "Altay-Yakut / Saka Destanları - Yaratılış, Alp Er Tunga, Şu (ilk dönem Türk destanları)",
+      "Hun Destanları - Oğuz Kağan, Atilla (devlet kurma ve fetih temalı)",
+      "Göktürk Destanları - Bozkurt, Ergenekon (yeniden doğuş ve kurtuluş temalı)",
+      "Uygur Destanları - Türeyiş, Göç (inanç, bereket ve yer değiştirme temalı)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Koşuğun Halk edebiyatındaki devamı 'koşma', Divan edebiyatındaki karşılığı 'gazel'dir.",
+      "Sagunun Halk edebiyatındaki devamı 'ağıt', Divan edebiyatındaki karşılığı 'mersiye'dir.",
+      "Bilinen en eski şairler arasında Aprın Çor Tigin, Kül Tarkan ve Çuçu sayılır.",
+      "Sözlü dönem ürünleri ilk kez Kaşgarlı Mahmut'un Divanü Lügati't-Türk adlı eserinde yazıya geçirilmiştir."
+    ]
+  },
+  {
+    "id": "islam_oncesi_02",
+    "ana_baslik": "İslamiyet Öncesi Türk Edebiyatı",
+    "alt_baslik": "Yazılı Dönem (Göktürk ve Uygur Metinleri)",
+    "konu_ozeti": "Türk edebiyatının bilinen ilk yazılı ürünleri 8. yüzyıla ait Göktürk (Orhun) Yazıtları'dır. Göktürk alfabesiyle (38 harfli, sağdan sola yazılan millî alfabe) oluşturulan bu taş kitabelerde siyasetname ve söylev özelliği öne çıkar; Türk devlet yönetimi, Çin'e karşı verilen bağımsızlık mücadelesi ve sosyal devlet anlayışı yalın, veciz ve sanatlı bir dille anlatılır. İlk anıt Vezir Tonyukuk (720-725), ikincisi Kültigin (732), üçüncüsü Bilge Kağan (735) adına dikilmiştir. Yazıtları ilk çözen Danimarkalı bilgin Vilhelm Thomsen'dir (1893). Uygur metinleri ise 9-10. yüzyıllarda Uygur alfabesiyle yazılmış, ağırlıklı olarak Budizm ve Maniheizm dinlerinin etkisini taşıyan dinî içerikli eserlerdir.",
+    "anahtar_yazar_eser": [
+      "Yollug Tigin - Kültigin ve Bilge Kağan Yazıtları (ilk Türk tarihçisi ve yazarı kabul edilir)",
+      "Vezir Tonyukuk - Tonyukuk Yazıtı (kendi adına diktirdiği ilk anıt, hatırat-söylev özelliği)",
+      "Uygur Metinleri - Altun Yaruk (Budizm esasları), Sekiz Yükmek (sekiz yığın, dinî-ahlaki), Irk Bitig (fal kitabı, Göktürk alfabesiyle yazılmıştır)",
+      "Uygur Hikâyesi - Kalyanamkara ve Papamkara (İyi Düşünceli ve Kötü Düşünceli Şehzade hikâyesi)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Irk Bitig Uygur döneminde yazılmasına rağmen Uygur değil Göktürk (Runik) alfabesiyle kaleme alınmıştır.",
+      "Orhun Yazıtları'nda 'Türk' adı ilk kez resmî metinlerde geçmiştir.",
+      "Uygur metinleriyle birlikte Türkçede ilk çeviri faaliyetleri ve yabancı dinî terimler başlamıştır.",
+      "Yenisey Yazıtları Orhun'dan daha eski olsa da okunabilir ve edebî değeri yüksek ilk metinler Göktürk Yazıtları'dır."
+    ]
+  },
+  {
+    "id": "gecis_01",
+    "ana_baslik": "Geçiş Dönemi Eserleri",
+    "alt_baslik": "Kutadgu Bilig ve Divanü Lügati't-Türk",
+    "konu_ozeti": "11 ve 12. yüzyıllarda Karahanlılar döneminde kaleme alınan Geçiş Dönemi eserleri, İslamiyet öncesi Türk kültürüyle İslami anlayışı sentezler. Yusuf Has Hacip'in 1069'da yazdığı Kutadgu Bilig (Mutluluk Veren Bilgi), Türk edebiyatının ilk İslami eseri, ilk siyasetnamesi, ilk mesnevisi ve aruzla yazılmış ilk eseridir. Beyitlerle ve şehname kalıbıyla yazılan eserde dört sembolik kişi konuşturularak alegorik bir devlet felsefesi sunulur: Kün Togdı (hükümdar/adalet), Ay Toldı (vezir/mutluluk), Ögdülmiş (vezirin oğlu/akıl) ve Odgurmış (derviş/akıbet). Kaşgarlı Mahmut'un 1072-1074 yıllarında Araplara Türkçe öğretmek ve Türkçenin Arapça kadar zengin olduğunu kanıtlamak için yazdığı Divanü Lügati't-Türk ise ilk Türkçe sözlük, ilk dil bilgisi kitabı ve Türk halk edebiyatı antolojisidir.",
+    "anahtar_yazar_eser": [
+      "Yusuf Has Hacip - Kutadgu Bilig (mesnevi, siyasetname; Hakaniye/Karahanlı Türkçesi, 6645 beyit ve 173 dörtlük)",
+      "Kaşgarlı Mahmut - Divanü Lügati't-Türk (ansiklopedik sözlük; Arapça yazılmış, Türkçe örnekli, Türk dünyası haritalı)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Kutadgu Bilig'de hem beyit hem dörtlük, hem de alegorik anlatım vardır; Tabgaç Buğra Han'a sunulmuştur.",
+      "Divanü Lügati't-Türk'te 7500'den fazla Türkçe sözcüğün yanı sıra koşuk, sagu, sav örnekleri ve ilk Türk dünyası haritası yer alır.",
+      "Divanü Lügati't-Türk Abbasi Halifesi Muktedî Billah'a sunulmuştur.",
+      "Her iki eser de Hakaniye (Karahanlı) Türkçesinin dil özelliklerini taşır."
+    ]
+  },
+  {
+    "id": "gecis_02",
+    "ana_baslik": "Geçiş Dönemi Eserleri",
+    "alt_baslik": "Atabetü'l-Hakayık ve Divan-ı Hikmet",
+    "konu_ozeti": "Edip Ahmet Yükneki tarafından 12. yüzyılda yazılan Atabetü'l-Hakayık (Hakikatlerin Eşiği), cömertlik, bilginin değeri, alçak gönüllülük ve dilin korunması gibi ahlaki konuları işleyen didaktik bir öğüt kitabıdır. Eser hem beyit hem de dörtlüklerden oluşur; aruzun şehname kalıbıyla ve Kutadgu Bilig'e oranla Arapça-Farsça kelimelerin arttığı bir Karahanlı Türkçesiyle kaleme alınmıştır. Hoca Ahmet Yesevi'nin 12. yüzyılda dervişlerine tasavvufu öğretmek için söylediği hikmetlerin toplandığı Divan-ı Hikmet ise dinî-tasavvufi Türk edebiyatının ilk örneğidir. Hece ölçüsü (7'li ve 12'li) ile dörtlük nazım birimi kullanılarak sade bir halk Türkçesiyle yazılmıştır.",
+    "anahtar_yazar_eser": [
+      "Edip Ahmet Yükneki - Atabetü'l-Hakayık (didaktik-ahlaki mesnevi; Emir Muhammed Dad Sipehsalar'a sunulmuş)",
+      "Hoca Ahmet Yesevi - Divan-ı Hikmet (tasavvufi şiir derlemesi; hikmet adı verilen dörtlükler)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Atabetü'l-Hakayık İslam ahlakını doğrudan öğütleyen yönüyle Kutadgu Bilig'in siyasetname ekseninden ayrılır.",
+      "Divan-ı Hikmet'teki hikmetler, Anadolu'daki Yunus Emre ve tekke edebiyatı geleneğinin temelini oluşturmuştur.",
+      "Atabetü'l-Hakayık'ta aruz ölçüsü, Divan-ı Hikmet'te ise ağırlıklı olarak hece ölçüsü hâkimdir.",
+      "Ahmet Yesevi 'Pir-i Türkistan' olarak anılır ve Yesevilik tarikatının kurucusudur."
+    ]
+  },
+  {
+    "id": "halk_01",
+    "ana_baslik": "Halk Edebiyatı",
+    "alt_baslik": "Anonim Halk Edebiyatı ve Geleneksel Türk Tiyatrosu",
+    "konu_ozeti": "Anonim Halk Edebiyatı, söyleyeni belli olmayan ve halkın ortak bilincini yansıtan ürünlerden oluşur. Nazım biçimlerinin başında tek dörtlükten ve 7'li hece ölçüsünden oluşan, aaxa düzeninde kafiyelenen mâni gelir (düz, kesik/cinaslı, yedekli/artık, karşılıklı mâni). Türküler ise ezgili olup asıl sözlerin yer aldığı 'bent' ve tekrarlanan 'kavuştak' (nakarat) bölümlerinden oluşur. Ninni ve ağıtlar da anonim nazım türleridir. Düzyazıda masal (döşeme, serim, düğüm, çözüm, dilek), halk hikâyesi, fıkra, efsane, tekerleme ve bilmeceler yer alır. Geleneksel Türk tiyatrosu ise yazılı metne dayanmayan, doğaçlama oynanan oyunlardır: Karagöz (gölge oyunu, tasvirler), Orta Oyunu (meydanda canlı oynanan), Meddah (tek kişilik taklit ve anlatı) ve Köy Seyirlik Oyunları.",
+    "anahtar_yazar_eser": [
+      "Mâni - 7'li hece, aaxa kafiye; ilk iki dize hazırlık, son iki dize asıl anlatım",
+      "Karagöz - Karagöz (cahil ama açık sözlü halk tipi), Hacivat (eğitimli ama kurnaz tip), oynatıcısına hayali/hayalbaz denir",
+      "Orta Oyunu - Pişekâr (Hacivat'ın karşılığı), Kavuklu (Karagöz'ün karşılığı), oynandığı alana palanga denir",
+      "Halk Hikâyesi - Kerem ile Aslı, Tahir ile Zühre, Arzu ile Kamber, Ferhat ile Şirin (nazım-nesir karışık)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Karagöz ve Orta Oyunu dört bölümden oluşur: Mukaddime (giriş), Muhavere (söyleşme), Fasıl (asıl oyun), Bitiş.",
+      "Meddahın elinde sopa ve omzunda mendil bulunur; tek kişilik gösteri sunar.",
+      "Mânide ilk dize 7 heceden azsa 'kesik (cinaslı) mâni', 4 dizeden fazlaysa 'yedekli mâni' adını alır.",
+      "Halk hikâyeleri destan döneminden modern romana geçişin ara halkası kabul edilir."
+    ]
+  },
+  {
+    "id": "halk_02",
+    "ana_baslik": "Halk Edebiyatı",
+    "alt_baslik": "Âşık Tarzı Halk Edebiyatı ve Önemli Temsilcileri",
+    "konu_ozeti": "Âşık tarzı (saz) edebiyatı, 'âşık' veya 'ozan' denen şairlerin bağlama (saz) eşliğinde doğaçlama söyledikleri ve son dörtlükte mahlas (tapşırma) kullandıkları gelenektir. En yaygın nazım şekli 11'li hece ölçüsüyle ve 3-5 dörtlük hâlinde söylenen koşmadır; konusuna göre güzelleme (aşk, doğa), koçaklama (yiğitlik), taşlama (eleştiri) ve ağıt (ölüm) türlerine ayrılır. Semai 8'li hece ölçüsüyle ve ezgisiyle öne çıkarken varsağı da 8'li heceyle söylenir fakat 'bre, hey, behey' gibi yiğitçe ünlemler içerir. Destan ise dörtlük sınırı olmayan, savaş, afet ve eşkıyalık gibi olayları işleyen en uzun halk şiiri şeklidir. Âşıklar şiirlerini 'cönk' adı verilen defterlerde toplarlar.",
+    "anahtar_yazar_eser": [
+      "Karacaoğlan (17. yy) - Hece ölçüsü ve sade dille aşk-doğa güzellemeleri (hiç aruz kullanmamış)",
+      "Köroğlu (16. yy) ve Dadaloğlu (19. yy) - Koçaklamalarıyla tanınan, direniş ve yiğitlik şairleri",
+      "Âşık Ömer (17. yy) ve Gevheri (17. yy) - Divan şiirinden etkilenip aruz kullanan âşıklar (Âşık Ömer'in Şairnamesi ünlüdür)",
+      "Seyrani (19. yy) - Taşlamalarıyla ünlü şair; Erzurumlu Emrah (19. yy) - Divan etkili hece ve aruz şairi",
+      "Âşık Veysel (20. yy) - Dostlar Beni Hatırlasın (insan sevgisi, toprak, doğa temalı son büyük temsilci)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Varsağıyı semainin aynı hece ölçüsünden (8'li) ayıran kesin işaret 'bre, hey, behey' ünlemleri ve Güneydoğu Toros/Varsak Türkmen havasıdır.",
+      "Karacaoğlan ve Dadaloğlu divan şiirinden etkilenmemiş, aruza hiç başvurmamıştır.",
+      "Bayburtlu Zihni'nin Sergüzeştname adlı eseri âşık edebiyatındaki önemli manzum otobiyografi-sergüzeşt örneklerindendir.",
+      "Âşık edebiyatında şairlerin şiirlerini topladıkları, aşağıdan yukarı açılan defterlere 'cönk' denir."
+    ]
+  },
+  {
+    "id": "halk_03",
+    "ana_baslik": "Halk Edebiyatı",
+    "alt_baslik": "Dinî-Tasavvufi (Tekke) Halk Edebiyatı",
+    "konu_ozeti": "Tekke edebiyatı, tasavvuf düşüncesini (Vahdet-i Vücut, insan-ı kâmil, ilahi aşk) halka sevdirmek ve öğretmek amacıyla tarikat çevrelerinde gelişmiştir. Hem hece hem aruz ölçüsü kullanılmış, dil âşık edebiyatına göre Arapça-Farsça tasavvufi terimler bakımından daha yüklü olmuştur. En yaygın nazım türü olan ilahi, Allah aşkını ve övgüsünü işler; tarikatlara göre farklı isimler alır (Mevlevilerde ayin, Bektaşilerde nefes, Alevilerde deme/deyiş, Yesevilerde hikmet, Gülşenilerde tapuğ). Diğer türler; tarikat adabını anlatan nutuk, ruhun Allah'tan gelip tekrar O'na dönüşünü işleyen devriye ve dinî-tasavvufi kavramlarla şakalaşır gibi görünerek derin anlam gizleyen şathiyedir.",
+    "anahtar_yazar_eser": [
+      "Yunus Emre (13-14. yy) - Risaletü'n-Nushiyye (aruzla yazılmış mesnevi), Divan (ilahi aşk ve sade Türkçe)",
+      "Hacı Bektaş Veli (13. yy) - Makalat (tasavvufun dört kapı kırk makam esasları, mensur)",
+      "Kaygusuz Abdal (15. yy) - Budalaname, Kitab-ı Miglate, Vücudname (şathiyeleri ve mizahi tasavvufuyla ünlü)",
+      "Pir Sultan Abdal (16. yy) - Hiç aruz kullanmayan, Alevi-Bektaşi edebiyatının coşkulu nefes ve deme şairi",
+      "Erzurumlu İbrahim Hakkı (18. yy) - Marifetname (ansiklopedik eser; tasavvuf, astronomi, tıp ve ahlak bilgileri)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Yunus Emre 'sehl-i mümteni' (görünüşte basit ama taklit edilmesi zor anlatım) sanatının en büyük ustasıdır.",
+      "Pir Sultan Abdal, Karacaoğlan ve Dadaloğlu gibi hiç aruz kullanmayan şairlerdendir.",
+      "Şathiye denince akla ilk gelen isim Kaygusuz Abdal'dır.",
+      "Hacı Bayram Veli, Eşrefoğlu Rumi (Müzekki'n-Nüfus) ve Niyazi-i Mısri tekke geleneğinin diğer önemli isimleridir."
+    ]
+  },
+  {
+    "id": "divan_01",
+    "ana_baslik": "Divan Edebiyatı",
+    "alt_baslik": "Beyitlerle Kurulan Nazım Şekilleri",
+    "konu_ozeti": "Divan edebiyatında beyit esasına dayalı nazım şekillerinde aruz ölçüsü zorunludur ve kafiye düzeni belirli kurallara bağlanmıştır. Gazel; aşk, şarap, sevgili ve bahar gibi lirik konuları işler, 5-15 beyitten oluşur ve aa, ba, ca... şeklinde uyaklanır; ilk beyte matla, son beyte (mahlasın bulunduğu) makta, en güzel beyte beytü'l-gazel denir. Kaside; din ve devlet büyüklerini övmek için yazılır, 33-99 beyittir ve nesib/teşbib, girizgâh, methiye, tegazzül, fahriye ve dua bölümlerinden oluşur. Mesnevi; her beyti kendi içinde uyaklı (aa, bb, cc...), beyit sınırı olmayan ve aşk, tarih, tasavvuf gibi uzun olayları anlatan nazım şeklidir (beş mesneviden oluşan bütüne 'hamse' denir). Kıta 2-12 beyit olup matla beyti olmayan şekildir; müstezat ise uzun dizelere 'ziyade' denen kısa dizeler eklenerek oluşturulur.",
+    "anahtar_yazar_eser": [
+      "Gazel - Beyit sayısı 5-15; bütün beyitleri aynı güzellikteki gazele 'yek-âvâz', aynı konuyu işleyene 'yek-âhenk' denir",
+      "Kaside - İlk beyte matla, son beyte makta, şairin adının geçtiği beyte taç beyit denir",
+      "Mesnevi - Divan edebiyatında modern roman ve hikâyenin yerini tutan uzun anlatı biçimi",
+      "Hamse Sahipleri - Ali Şir Nevai (ilk hamse), Hamdullah Hamdi (Anadolu'daki ilk hamse), Taşlıcalı Yahya, Nev'izade Atai"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Gazelin dizelerinin ortasından da uyaklı olan türüne 'musammat gazel' denir.",
+      "Kaside redifine veya nesibindeki tasvire göre adlandırılır: Su Kasidesi (redif), Bahariye, Iydiye, Ramazaniye.",
+      "Mesnevide her beytin kendi içinde uyaklanması (aa, bb, cc) uzun hikâyeler yazmaya olanak sağlar.",
+      "Fuzuli ve Baki'nin hamse sahibi olmadıkları sınavlarda çeldirici olarak sorulur."
+    ]
+  },
+  {
+    "id": "divan_02",
+    "ana_baslik": "Divan Edebiyatı",
+    "alt_baslik": "Bentlerle Kurulan Nazım Şekilleri ve Nazım Türleri",
+    "konu_ozeti": "Bentlerle kurulan şekillerin başında tek dörtlükten oluşan ve aaxa düzeninde uyaklanan rubai (felsefi-tasavvufi, özel aruz kalıpları) ile Türklerin divan edebiyatına kazandırdığı tuyuğ (failatün failatün failün kalıbı, cinaslı kafiye) gelir. Şarkı da Türklere özgü olup bestelenmek için yazılır; genellikle dörtlüklerden oluşur ve üçüncü dizeye 'miyan', tekrarlanan son dizeye 'nakarat' denir. Terkib-i bent ve terci-i bent, hane ve vasıta beyitlerinden oluşan uzun biçimlerdir: terkib-i bentte vasıta beyti her bent sonunda değişir (toplumsal yergi, mersiye), terci-i bentte ise aynı kalır (Allah'ın kudreti, evren). Nazım türleri ise içeriğe göre belirlenir: tevhit (Allah'ın birliği), münacat (Allah'a yakarış), naat (Hz. Peygamber'e övgü), methiye (devlet büyüğüne övgü), mersiye (ölüm/ağıt), hicviye (yergi) ve fahriye (şairin kendini övmesi).",
+    "anahtar_yazar_eser": [
+      "Rubai - Ömer Hayyam (İran edebiyatı), Azmizade Haleti (Türk edebiyatında ustası)",
+      "Tuyuğ - Kadı Burhaneddin (en önemli temsilcisi), Nesimi",
+      "Şarkı - Nedim (en büyük ustası), Naili (ilk şarkı yazarı)",
+      "Terkib-i Bent - Bağdatlı Ruhi ve ona nazire yazan Ziya Paşa; Mersiye - Baki'nin Kanuni Mersiyesi"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Tuyuğ ve şarkı Türklerin divan edebiyatına armağan ettiği iki özgün nazım şeklidir.",
+      "Terkib-i bentte vasıta beyti değişir; terci-i bentte vasıta beyti aynen tekrarlanır.",
+      "Dörtlüklerle yazılan murabba, 3-7 bent olup son dizesi nakarat olabilir.",
+      "Hilye (Hz. Muhammed'in fiziksel-ahlaki özellikleri), mevlid (Süleyman Çelebi'nin Vesiletü'n-Necat'ı) ve pendname (öğüt) önemli nazım türlerindendir."
+    ]
+  },
+  {
+    "id": "divan_03",
+    "ana_baslik": "Divan Edebiyatı",
+    "alt_baslik": "Divan Nesri Çeşitleri ve Edebî Akımlar/Üsluplar",
+    "konu_ozeti": "Divan edebiyatında düzyazıya 'inşa', yazarına 'münşi', eserlerin toplandığı kitaplara 'münşeat' denir. Divan nesri üçe ayrılır: Halkın anlayacağı açık dille yazılan sade nesir (Mercimek Ahmet - Kabusname, Seydi Ali Reis - Mir'atü'l-Memalik, Evliya Çelebi); hem anlaşılır hem yer yer sanatlı orta nesir (Kâtip Çelebi, Naima, Peçevi); hüner göstermek amacıyla ağır tamlamalar, seciler (iç uyak) ve uzun cümlelerle kurulan süslü nesir (Sinan Paşa - Tazarruname, Veysi, Nergisi). Divan şiirinde zamanla dört üslup gelişmiştir: 16. yüzyılda sade Türkçe arayışı olan Türki-i Basit; 17. yüzyılda anlam derinliği, hayal gücü ve kapalı imgeye dayanan Sebk-i Hindî; atasözleri, düşünce ve öğüt ağırlıklı Hikemî Şiir (Nabi ekolü); ve 18. yüzyılda İstanbul Türkçesi ile günlük yaşamı işleyen Mahallîleşme (Nedim).",
+    "anahtar_yazar_eser": [
+      "Sinan Paşa - Tazarruname (ilk süslü nesir örneği)",
+      "Sebk-i Hindî Temsilcileri - Naili, Neşati, Şeyh Galip (anlamda derinlik, imge ve mazmun yoğunluğu)",
+      "Hikemî Şiir - Nabi (Hayriyye, Hayrabad; düşünce ve nasihat odaklı)",
+      "Mahallîleşme Akımı - Nedim (İstanbul hayatı, şuhane gazeller ve halk söyleyişleri)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Divan nesrinde dize sonu kafiyesi yerine cümle içinde yapılan ses benzerliğine 'seci' denir.",
+      "Türki-i Basit'in başlıca temsilcileri Tatavlalı Mahremi, Edirneli Nazmi ve Aydınlı Visali'dir.",
+      "Tezkireler günümüzdeki edebiyat tarihlerinin ve biyografilerin yerini tutan önemli nesir kaynaklarıdır (ilk tezkire: Ali Şir Nevai - Mecalisü'n-Nefais; Anadolu'daki ilk tezkire: Sehi Bey - Heşt Behişt).",
+      "Seydi Ali Reis'in Mir'atü'l-Memalik'i Türk edebiyatının ilk gezi yazısı kabul edilir."
+    ]
+  },
+  {
+    "id": "divan_04",
+    "ana_baslik": "Divan Edebiyatı",
+    "alt_baslik": "13-15. Yüzyıl Divan Şairleri ve Nesir Ustaları",
+    "konu_ozeti": "Anadolu'da Divan edebiyatı 13. yüzyılda Hoca Dehhani'nin din dışı gazel ve kasideleriyle başlar; Mevlana Celaleddin Rumi eserlerini Farsça yazarak tasavvuf düşüncesini evrenselleştirir. 14. yüzyılda Gülşehri (Mantıku't-Tayr), Âşık Paşa (Garibname - Türkçenin önemini vurgular), Kadı Burhaneddin (tuyuğ ustası), Nesimi (Hurufilik) ve Ahmedi (İskendername) öne çıkar. 15. yüzyılda ise edebiyat sanatlı ve bilinçli bir kimlik kazanır: Şeyhi'nin Harname'si Türk edebiyatının ilk fabl/hiciv başyapıtıdır; Süleyman Çelebi Vesiletü'n-Necat (Mevlid) ile ünlenir; Ahmet Paşa ve Necati Bey gazeli Türkçeleştirir; Çağatay sahasının devi Ali Şir Nevai Muhakemetü'l-Lügateyn'de Türkçenin Farsçadan üstünlüğünü savunur.",
+    "anahtar_yazar_eser": [
+      "Hoca Dehhani (13. yy) - Selçuklu Şehnamesi (ilk din dışı divan şairi)",
+      "Mevlana (13. yy) - Mesnevi, Divan-ı Kebir, Fihi Ma Fih, Mecalis-i Seb'a, Mektubat (Farsça tasavvufi eserler)",
+      "Şeyhi (15. yy) - Harname (alegorik-satirik mesnevi), Hüsrev ü Şirin (aşk mesnevisi)",
+      "Ali Şir Nevai (15. yy) - Muhakemetü'l-Lügateyn (dil karşılaştırması), Mecalisü'n-Nefais (ilk tezkire), Hamse",
+      "Mercimek Ahmet (15. yy) - Kabusname (sade nesir); Sinan Paşa (15. yy) - Tazarruname (süslü nesir)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Âşık Paşa'nın Garibname'si, Arapça ve Farsça yerine Türkçeyi savunması yönüyle millî bilinç örneğidir.",
+      "Necati Bey şiirlerinde atasözü ve deyimleri yoğun kullanarak 'yerlileşme' eğilimini başlatmıştır.",
+      "Ahmet Paşa, Fatih Sultan Mehmet'e sunduğu 'Kerem Kasidesi' ile idamdan kurtulmuş ve 'Sultanü'ş-Şuara' anılmıştır.",
+      "Şeyhi'nin Harname'si, öküzlerin boynuzuna özenip kulağından ve kuyruğundan olan bir eşeğin hicvidir."
+    ]
+  },
+  {
+    "id": "divan_05",
+    "ana_baslik": "Divan Edebiyatı",
+    "alt_baslik": "16-19. Yüzyıl Divan Şairleri ve Nesir Ustaları",
+    "konu_ozeti": "16. yüzyıl Divan edebiyatının altın çağıdır: Azeri Türkçesiyle ilahi ve beşerî aşk acısını işleyen Fuzuli ile din dışı, dünyevi zevkleri ve İstanbul ihtişamını 'rindane' üslupla işleyen Baki bu dönemin zirveleridir. 17. yüzyılda kaside ve hicvin sert üsluplu ustası Nef'i, hikemî şiirin öncüsü Nabi ve Sebk-i Hindî temsilcileri Naili ile Neşati öne çıkar; nesirde Kâtip Çelebi, Evliya Çelebi ve Naima devleşir. 18. yüzyılda Lale Devri'nin neşeli ve şuhane şairi Nedim ile Divan edebiyatının son büyük ustası, Sebk-i Hindî temsilcisi Şeyh Galip (Hüsn ü Aşk) parlar. 19. yüzyılda Enderunlu Fazıl ve Yenişehirli Avni gibi şairlerle klasik gelenek sona doğru yaklaşır.",
+    "anahtar_yazar_eser": [
+      "Fuzuli (16. yy) - Leyla vü Mecnun (mesnevi), Su Kasidesi, Şikâyetname (ilk hiciv mektubu), Beng ü Bade",
+      "Baki (16. yy) - Divan, Kanuni Mersiyesi (Sultanü'ş-Şuara; hiç mesnevisi yoktur)",
+      "Nef'i (17. yy) - Siham-ı Kaza (hiciv/yergi kitabı), Türkçe ve Farsça Divan (abartılı övgü ve yergi)",
+      "Nedim (18. yy) - Divan (şarkı ustası, Lale Devri İstanbul'u); Şeyh Galip (18. yy) - Hüsn ü Aşk (tasavvufi-alegorik mesnevi)",
+      "Kâtip Çelebi (17. yy) - Keşfü'z-Zünun, Cihannüma; Evliya Çelebi - Seyahatname (10 ciltlik gezi eseri)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Fuzuli 'âşıkane', Baki 'rindane', Nabi 'hikemî', Nedim 'şuhane' gazelin en büyük ustalarıdır.",
+      "Fuzuli'nin Şikâyetname'si maaş alamamasını hicvettiği mektup türündeki ilk büyük edebî eserdir.",
+      "Bağdatlı Ruhi 16. yüzyılda yazdığı Terkib-i Bent ile toplumsal aksaklıkları hicvetmiştir.",
+      "Şeyh Galip, Nabi'nin Hayrabad'ından daha güzel bir eser yazmak iddiasıyla 26 yaşında Hüsn ü Aşk'ı kaleme almıştır."
+    ]
+  },
+  {
+    "id": "akim_01",
+    "ana_baslik": "Edebî Akımlar",
+    "alt_baslik": "Klasisizm ve Romantizm",
+    "konu_ozeti": "Klasisizm (Kuralcılık), 17. yüzyılda Fransa'da gelişmiş; akıl ve sağduyuyu, kusursuz biçimi ve eski Yunan-Latin edebiyatını örnek almayı esas almıştır. Konular tarihten ve mitolojiden seçilir, kahramanlar soylulardan oluşur, 'üç birlik kuralı' (yer, zaman, olay birliği) uygulanır ve sanatçı eserinde kişiliğini gizler. Romantizm (Coşumculuk) ise 18. yüzyıl sonu - 19. yüzyıl başında klasisizme tepki olarak doğmuştur. Akıl yerine duygu ve hayale, kurallar yerine özgürlüğe yönelir; Victor Hugo'nun Cromwell önsözüyle ilkeleri belirlenmiştir. Romantikler eserlerinde kişiliklerini gizlemez, iyileri tamamen iyi kötüleri tamamen kötü çizer (tek yönlü tipler), doğaya sığınır ve üç birlik kuralını yıkarlar.",
+    "anahtar_yazar_eser": [
+      "Klasisizm - Molière (Cimri, Tartuffe), Corneille, Racine, La Fontaine, La Bruyère; Türk edebiyatında Şinasi ve Ahmet Vefik Paşa",
+      "Romantizm - Victor Hugo (Sefiller, Notre Dame'ın Kamburu), Goethe, Schiller, Rousseau, Puşkin; Türk edebiyatında Namık Kemal ve Ahmet Mithat Efendi"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Klasisizmde 'sanat için sanat' ve evrensel değişmez insan doğası; romantizmde 'toplum için sanat' ve millî tarih/din/doğa vardır.",
+      "Klasik eserlerde argo ve kaba söz bulunmaz; romantikler günlük dili ve zıtlıkları (güzel-çirkin, iyi-kötü) rahatça kullanır.",
+      "Klasisizmde tiyatroda trajedi ve komedi öne çıkarken romantizmde dram türü doğmuştur.",
+      "Tanzimat I. Dönem sanatçılarının çoğu romantizm etkisindedir (Şinasi klasisizme yakındır)."
+    ]
+  },
+  {
+    "id": "akim_02",
+    "ana_baslik": "Edebî Akımlar",
+    "alt_baslik": "Realizm ve Natüralizm",
+    "konu_ozeti": "Realizm (Gerçekçilik), 19. yüzyılın ikinci yarısında romantizmin aşırı duygusallığına tepki olarak doğmuştur; Auguste Comte'un pozitivizm felsefesinden beslenir. Gözlem, belge ve nesnellik esastır; sanatçı eserinde kişiliğini gizler, olağanüstü rastlantılardan kaçınır ve sıradan insanın yaşamını fotoğrafçı tarafsızlığıyla aktarır. Natüralizm (Doğalcılık) ise realizmin bilim ve deneyle ileri götürülmüş aşamasıdır. Emile Zola'nın öncülüğündeki bu akımda 'determinizm' (aynı nedenler aynı sonuçları doğurur) ilkesi, soyaçekim ve çevre etkisi öne çıkar. Natüralist yazar bir bilim insanı gibi toplumun laboratuvarını kurar; en çirkin ve kaba gerçekleri bile argo kullanarak sansürsüz aktarır.",
+    "anahtar_yazar_eser": [
+      "Realizm - Gustave Flaubert (Madame Bovary), Stendhal, Balzac, Tolstoy, Dostoyevski, Çehov, Dickens; Türk edebiyatında Recaizade Mahmut Ekrem, Halit Ziya",
+      "Natüralizm - Emile Zola (Nana, Germinal, Meyhane), Guy de Maupassant, Alphonse Daudet; Türk edebiyatında Nabizade Nazım ve Hüseyin Rahmi Gürpınar"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Realizmde gözlem ve tarafsızlık; natüralizmde ise deney, soyaçekim, determinizm ve çevre şartları belirleyicidir.",
+      "Madame Bovary realizmin ilk büyük başyapıtı kabul edilir.",
+      "Emile Zola'nın 'Deneysel Roman' adlı eseri natüralizmin kuramsal bildirgesidir.",
+      "Türk edebiyatında ilk realist roman Araba Sevdası, ilk natüralist roman denemesi ise Karabibik ve Zehra sayılır."
+    ]
+  },
+  {
+    "id": "akim_03",
+    "ana_baslik": "Edebî Akımlar",
+    "alt_baslik": "Parnasizm ve Sembolizm",
+    "konu_ozeti": "Parnasizm, 19. yüzyılda Fransa'da şiirde realizmin yansıması olarak doğmuştur. Duygusallıktan ve öğreticilikten kaçınan parnasçılar 'sanat için sanat' ilkesini benimser; dış dünyanın, tarihin ve doğanın nesnel, ressamane tasvirini yaparlar. Biçim kusursuzluğuna, ölçü ve kafiyeye büyük önem verilir. Sembolizm (Simgecilik) ise parnasizmin katı gerçekçiliğine tepki olarak doğmuştur. Dış gerçeği olduğu gibi anlatmak yerine şairde bıraktığı izlenimleri simgeler, imgeler ve kapalı anlatımla sezdirmeyi hedefler. Sembolistler için anlam kapalılığı doğaldır ve 'musiki' şiirin en vazgeçilmez unsurudur; alacakaranlık, ay ışığı, akşam ve hüzün gibi belirsiz zamanlar sık işlenir.",
+    "anahtar_yazar_eser": [
+      "Parnasizm - Gautier, Banville, Leconte de Lisle, Heredia; Türk edebiyatında Tevfik Fikret ve Yahya Kemal Beyatlı",
+      "Sembolizm - Charles Baudelaire (Kötülük Çiçekleri), Verlaine, Mallarmé, Rimbaud, Paul Valéry; Türk edebiyatında Cenap Şahabettin, Ahmet Haşim, Cahit Sıtkı"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Parnasizm 'ressamlık ve biçim mükemmelliği'; sembolizm 'müzikalite ve anlam kapalılığı' eksenindedir.",
+      "Parnasizm sadece şiirde görülen bir akımdır.",
+      "Verlaine'in 'Her şeyden önce musiki' dizesi sembolizmin özeti kabul edilir.",
+      "Ahmet Haşim'in 'Piyale' önsözü (Şiir Hakkında Bazı Mülahazalar) Türk edebiyatında sembolizmin en ünlü manifestosudur."
+    ]
+  },
+  {
+    "id": "akim_04",
+    "ana_baslik": "Edebî Akımlar",
+    "alt_baslik": "Empresyonizm, Ekspresyonizm, Fütürizm ve Dadaizm",
+    "konu_ozeti": "Empresyonizm (İzlenimcilik), dış dünyanın nesnel gerçekliğini değil sanatçının iç dünyasında bıraktığı anlık duyum ve izlenimleri aktarmayı amaçlar. Ekspresyonizm (Dışavurumculuk) ise buna karşıt olarak sanatçının içindeki bunalım, öfke ve ruhsal çalkantıyı doğrudan dışa vurur. Fütürizm (Gelecekçilik), 20. yüzyıl başında Marinetti tarafından İtalya'da başlatılmıştır; geçmişe ait her şeyi reddeder, hız, makine, fabrika, gürültü ve savaşı yüceltir, serbest dizeyi ve noktalama işaretlerinin kırılmasını savunur. Dadaizm ise I. Dünya Savaşı yıkımının yarattığı anlamsızlıkla Tristan Tzara öncülüğünde doğmuş; tüm sanat, akıl, mantık ve dil kurallarını yıkan bir başkaldırı ve kuralsızlık akımı olmuştur.",
+    "anahtar_yazar_eser": [
+      "Empresyonizm - Rainer Maria Rilke, Verlaine, Ahmet Haşim (bireysel izlenim ve ışık-renk oyunları)",
+      "Ekspresyonizm - Franz Kafka, Eugene O'Neill, Georg Trakl (bireysel yabancılaşma ve iç çığlık)",
+      "Fütürizm - Filippo Tommaso Marinetti, Vladimir Mayakovski; Türk edebiyatında Nazım Hikmet",
+      "Dadaizm - Tristan Tzara (tüm geleneksel biçimleri ve mantığı reddeden kısa ömürlü akım)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Fütürizmde 'makineleşme ve hız' ile basamaklı serbest dizeler ayırt edici anahtardır.",
+      "Dadaizm kelimesi sözlükten rastgele seçilmiştir ve 'kuralsızlık/kural tanımazlık' esastır.",
+      "Ekspresyonizm dıştan içe değil, 'içten dışa' bir anlatım ve bunalım yansıtmasıdır.",
+      "Nazım Hikmet'in 'Makinalaşmak' şiiri fütürizm ve Mayakovski etkisinin en bilinen Türk örneğidir."
+    ]
+  },
+  {
+    "id": "akim_05",
+    "ana_baslik": "Edebî Akımlar",
+    "alt_baslik": "Sürrealizm ve Egzistansiyalizm",
+    "konu_ozeti": "Sürrealizm (Gerçeküstücülük), 1924'te André Breton'un bildirgesiyle ve Sigmund Freud'un psikanaliz kuramının etkisiyle doğmuştur. Akıl ve mantık denetimini dışlayarak bilinçaltını, rüyaları, çağrışımları ve otomatik yazı tekniğini sanatın kaynağı yapar. Türk edebiyatında özellikle İkinci Yeni şiirini derinden etkilemiştir. Egzistansiyalizm (Varoluşçuluk) ise II. Dünya Savaşı sonrası Jean-Paul Sartre ve Albert Camus gibi düşünür-yazarlarla öne çıkmıştır. Temel ilkesi 'varoluş özden önce gelir' şeklindedir; insan önce dünyaya atılır, kendi özgür seçimleriyle özünü yaratır ve bu seçimin sorumluluğuyla 'bunalım/saçma (absürd)' duygusunu yaşar.",
+    "anahtar_yazar_eser": [
+      "Sürrealizm - André Breton, Paul Éluard, Louis Aragon; Türk edebiyatında İkinci Yeni şairleri ve Garip'te kısmi etki",
+      "Egzistansiyalizm - Jean-Paul Sartre (Bulantı), Albert Camus (Yabancı, Veba), Simone de Beauvoir; Türk edebiyatında Yusuf Atılgan, Oğuz Atay, Ferit Edgü"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Sürrealizmde rüya, bilinçaltı, hipnoz ve Freud'un psikanalizi temel anahtar kelimelerdir.",
+      "Otomatik yazı, aklın denetimi olmadan zihinden geçenlerin hızla kâğıda dökülmesidir.",
+      "Egzistansiyalizmde 'özgürlük, sorumluluk, yabancılaşma ve saçma (absürd)' kavramları belirgindir.",
+      "Albert Camus'nün Yabancı romanındaki Meursault karakteri varoluşçu yabancılaşmanın en ünlü tipidir."
+    ]
+  },
+  {
+    "id": "tanzimat_01",
+    "ana_baslik": "Tanzimat Dönemi Edebiyatı",
+    "alt_baslik": "I. Dönem Genel Özellikleri, İlkler ve Gazete/Eleştiri",
+    "konu_ozeti": "Tanzimat edebiyatı 1860'ta Şinasi ve Agâh Efendi'nin çıkardığı ilk özel gazete Tercüman-ı Ahval ile başlar. I. Dönem (1860-1876) sanatçıları 'sanat toplum içindir' ilkesiyle hareket etmiş; hak, adalet, özgürlük, vatan, eşitlik ve meşrutiyet gibi yeni kavramları halka ulaştırmayı hedeflemiştir. Divan nazım şekilleri (kaside, gazel, terkib-i bent) kullanılmaya devam etse de içerik tamamen değişmiş, şiire başlık konmaya başlanmıştır. Dilin sadeleştirilmesi savunulsa da uygulamada pek başarılı olunamamıştır. Bu dönemde Batı'dan roman, hikâye, tiyatro, makale, eleştiri ve gazete gibi yeni türler edebiyatımıza girmiştir. Romantizm ve kısmen klasisizm etkilidir.",
+    "anahtar_yazar_eser": [
+      "İlk Özel Gazete - Şinasi ve Agâh Efendi - Tercüman-ı Ahval (1860); İlk Makale - Mukaddime",
+      "İlk Resmî Gazete - Takvim-i Vekayi (1831); İlk Yarı Resmî Gazete - Ceride-i Havadis (1840)",
+      "İlk Çeviri Roman - Yusuf Kâmil Paşa - Telemak (1859, Fénelon'dan); İlk Yerli Roman - Şemsettin Sami - Taaşşuk-ı Talat ve Fitnat (1872)",
+      "İlk Tiyatro - Şinasi - Şair Evlenmesi (1860, töre komedisi); Sahnelenen İlk Tiyatro - Namık Kemal - Vatan yahut Silistre (1873)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Tanzimat I. Dönemde 'biçim eski (Divan), içerik yeni (Batılı)' ikiliği belirgindir.",
+      "İlk hikâye kitabı Ahmet Mithat Efendi'nin Letaif-i Rivayat'ıdır (1870).",
+      "İlk edebî roman Namık Kemal'in İntibah'ı (1876), ilk tarihî roman ise Cezmi'sidir (1880).",
+      "İlk eleştiri yazısı Namık Kemal'in Lisan-ı Osmanînin Edebiyatı Hakkında Bazı Mülahazatı Şamildir; ilk eleştiri eseri ise Tahrib-i Harabat'tır."
+    ]
+  },
+  {
+    "id": "tanzimat_02",
+    "ana_baslik": "Tanzimat Dönemi Edebiyatı",
+    "alt_baslik": "I. Dönem Başlıca Sanatçıları",
+    "konu_ozeti": "I. Dönem edebiyatı öncü ve çok yönlü sanatçılar üzerine kurulmuştur. Şinasi, yeniliklerin ve klasisizmin öncüsü olup noktalama işaretlerini ilk kez kullanmış, ilk makale ve ilk yerli tiyatroyu yazmıştır. Namık Kemal 'Vatan Şairi' olarak romantizmin en coşkulu temsilcisidir; roman, tiyatro, şiir ve eleştiride vatan ve hürriyet temalarını işlemiştir. Ziya Paşa eski ile yeni arasında bocalayan şair olup 'Şiir ve İnşa'da halk şiirini, 'Harabat'ta ise divan şiirini savunmuştur. Ahmet Mithat Efendi 'yazı makinesi' ve 'Hâce-i Evvel' olarak halkı bilgilendirmeyi amaçlayan 200'e yakın eser vermiştir. Şemsettin Sami dil ve sözlük çalışmalarıyla (Kamus-ı Türki), Ahmet Vefik Paşa ise Molière uyarlamaları ve tiyatro çevirileriyle öne çıkmıştır.",
+    "anahtar_yazar_eser": [
+      "Şinasi - Şair Evlenmesi (ilk tiyatro), Tercüme-i Manzume (ilk şiir çevirisi), Durub-ı Emsal-i Osmaniye (atasözleri)",
+      "Namık Kemal - Vatan yahut Silistre (tiyatro), İntibah (ilk edebî roman), Cezmi (ilk tarihî roman), Hürriyet Kasidesi",
+      "Ziya Paşa - Harabat (antoloji), Terkib-i Bent, Zafername (hiciv), Defter-i Âmal (anı)",
+      "Ahmet Mithat Efendi - Felâtun Bey ile Râkım Efendi, Hasan Mellah, Letaif-i Rivayat (ilk hikâye)",
+      "Şemsettin Sami - Taaşşuk-ı Talat ve Fitnat (ilk yerli roman), Kamus-ı Türki; Ahmet Vefik Paşa - Lehçe-i Osmani"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Ziya Paşa'nın Şiir ve İnşa makalesi ile Harabat antolojisi arasındaki çelişkiyi Namık Kemal 'Tahrib-i Harabat' ve 'Takip' ile sertçe eleştirmiştir.",
+      "Ahmet Mithat Efendi romanlarında olayın akışını kesip okura bilgi verir (romantik/meddah tekniği).",
+      "Ahmet Vefik Paşa Bursa'da tiyatro binası açmış ve Molière'den uyarladığı 'Zor Nikâh, Zoraki Tabip' gibi eserlerle tanınmıştır.",
+      "Şinasi'nin çıkardığı Tasvir-i Efkâr gazetesi daha sonra Namık Kemal'e devredilmiştir."
+    ]
+  },
+  {
+    "id": "tanzimat_03",
+    "ana_baslik": "Tanzimat Dönemi Edebiyatı",
+    "alt_baslik": "II. Dönem Özellikleri ve Başlıca Sanatçıları",
+    "konu_ozeti": "Tanzimat II. Dönem (1876-1896), dönemin siyasi baskıları nedeniyle sanatçıların toplumsal konulardan uzaklaşıp bireysel duygulara ve 'sanat için sanat' anlayışına döndüğü evredir. Şiirde doğa, ölüm, aşk ve metafizik temalar işlenmiş; dil I. Döneme göre daha ağırlaşmıştır. Şiirde romantizm etkiliyken roman ve hikâyede realizm ile natüralizm başlar. Recaizade Mahmut Ekrem 'güzel olan her şey şiirin konusudur' diyerek yeni edebiyatı savunmuş ve Servetifünun'un doğuşunu hazırlamıştır. Abdülhak Hamit Tarhan 'Şair-i Âzam' unvanıyla metafizik şiiri ve sahnelenmekten çok okunmak için yazılan manzum tiyatrolarıyla öne çıkar. Eski edebiyat taraftarlarının önderi Muallim Naci ise Recaizade ile ünlü 'göz için/kulak için kafiye' ve 'abes-muktebes' tartışmasına girmiştir.",
+    "anahtar_yazar_eser": [
+      "Recaizade Mahmut Ekrem - Araba Sevdası (ilk realist roman), Zemzeme (şiir), Talim-i Edebiyat, Takdir-i Elhan",
+      "Abdülhak Hamit Tarhan - Sahra (ilk pastoral şiir), Makber (ölüm/metafizik), Eşber (aruzlu ilk manzum tiyatro)",
+      "Samipaşazade Sezai - Sergüzeşt (esaret, romantizmden realizme geçiş), Küçük Şeyler (Batılı anlamda ilk modern hikâyeler)",
+      "Nabizade Nazım - Karabibik (ilk köy romanı), Zehra (ilk psikolojik roman denemesi, natüralist özellikler)",
+      "Muallim Naci - Demdeme (Zemzeme'ye cevap/eleştiri), Ateşpare, Köylü Kızların Şarkısı (ilk köy şiiri)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Recaizade 'kulak için kafiye'yi savunurken Muallim Naci 'göz için kafiye'yi savunmuştur.",
+      "Araba Sevdası'ndaki Bihruz Bey karakteri yanlış Batılılaşmanın en bilinen alaycı tipidir.",
+      "Abdülhak Hamit Tarhan'ın Validem adlı şiiri kafiyesiz ilk şiir örneği kabul edilir.",
+      "İlk kez noktalama işaretlerine dikkat edilen modern kısa hikâyeler Samipaşazade Sezai'nin Küçük Şeyler'indedir."
+    ]
+  },
+  {
+    "id": "servet_01",
+    "ana_baslik": "Servetifünun (Edebiyat-ı Cedide) Dönemi",
+    "alt_baslik": "Genel Özellikler ve Şiir",
+    "konu_ozeti": "1896'da Tevfik Fikret'in Servet-i Fünun dergisinin yazı işleri müdürlüğüne getirilmesiyle başlayan ve 1901'de Hüseyin Cahit Yalçın'ın 'Edebiyat ve Hukuk' makalesi yüzünden derginin kapatılmasıyla sona eren bu dönem 'sanat için sanat' anlayışını benimser. Ağır, Arapça-Farsça tamlamalarla yüklü bir dil kullanılmış; şiirde parnasizm ve sembolizm, romanda realizm ve natüralizm etkili olmuştur. Aruz ölçüsü başarıyla Türkçeye uygulanmış, beyit hâkimiyeti yıkılarak anlamın birkaç dizeye taşındığı 'anjambman' (dize kırma) tekniği yaygınlaşmıştır. Batı'dan sone, terzarima, triyole ve balad nazım şekilleri alınmış, ayrıca serbest müstezat geliştirilmiştir.",
+    "anahtar_yazar_eser": [
+      "Tevfik Fikret - Rübab-ı Şikeste, Haluk'un Defteri, Şermin (çocuklara hece ölçüsüyle tek kitabı), Sis (İstanbul'a öfke)",
+      "Cenap Şahabettin - Elhan-ı Şita (kar yağışını anlatan sembolist başyapıt), Tamat (şiir), Hac Yolunda (gezi)",
+      "Süleyman Nazif - Gizli Figanlar, Batarya ile Ateş, Kara Bir Gün (işgale karşı ünlü makale)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Tevfik Fikret'in şiirleri iki döneme ayrılır: Servetifünun döneminde bireysel ve parnasçı, 1901 sonrası toplumsal ve eleştirel (Sis, Tarihi Kadim).",
+      "Tevfik Fikret Şermin dışındaki tüm şiirlerini aruz ölçüsüyle yazmıştır.",
+      "Cenap Şahabettin 'saat-i semenfam' (yasemin kokulu saatler) gibi alışılmamış tamlamalar kullanmış, sembolizmin Türk şiirindeki ilk büyük temsilcisi olmuştur.",
+      "Bu dönemde 'mensur şiir' türünün ilk örneklerini Halit Ziya (Mezardan Sesler) ve Mehmet Rauf (Siyah İnciler) vermiştir."
+    ]
+  },
+  {
+    "id": "servet_02",
+    "ana_baslik": "Servetifünun (Edebiyat-ı Cedide) Dönemi",
+    "alt_baslik": "Roman, Hikâye ve Öğretici Metinler",
+    "konu_ozeti": "Servetifünun roman ve hikâyesinde realizm ile natüralizm ilkeleri başarıyla uygulanmış, olaylar İstanbul'un seçkin ve eğitimli çevrelerinde (konak ve yalılarda) geçirilmiştir. Yazarlar kişiliklerini gizlemiş, ruh çözümlemelerine ve çevre tasvirlerine önem vermiştir. Dil sanatlı ve devrik/eksiltili cümlelerle yüklüdür. Türk romanı teknik açıdan ilk olgun ve Batılı örneklerine bu dönemde Halit Ziya Uşaklıgil ile ulaşmıştır. Öğretici metinlerde ise eleştiri ve deneme yazıları öne çıkmış; dönemin en güçlü savunucusu Hüseyin Cahit Yalçın olmuştur.",
+    "anahtar_yazar_eser": [
+      "Halit Ziya Uşaklıgil - Mai ve Siyah (Ahmet Cemil), Aşk-ı Memnu (Bihter-Behlül), Kırık Hayatlar, Nemide, Bir Ölünün Defteri",
+      "Mehmet Rauf - Eylül (ilk psikolojik roman; Suat-Süreyya-Necip), Genç Kız Kalbi, Siyah İnciler (mensur şiir)",
+      "Hüseyin Cahit Yalçın - Kavgalarım (eleştiri), Hayal İçinde (roman), Edebiyat ve Hukuk (dergiyi kapatan çeviri makale)",
+      "Ahmet Hikmet Müftüoğlu - Haristan ve Gülistan (Servetifünun dönemi), Çağlayanlar ve Gönül Hanım (Millî Edebiyat dönemi)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Mai ve Siyah'taki Ahmet Cemil karakteri, Servetifünun neslinin hayal kırıklığını ve edebiyat anlayışını temsil eder.",
+      "Aşk-ı Memnu, Batılı tekniğe tamamen uygun ilk kusursuz Türk romanı sayılır.",
+      "Mehmet Rauf'un Eylül adlı eseri Türk edebiyatının ilk psikolojik romanıdır (Zehra ilk denemedir).",
+      "Hüseyin Cahit Yalçın, Ahmet Mithat Efendi'nin Servetifünunculara 'Dekadanlar' demesi üzerine sert polemiklere girmiştir."
+    ]
+  },
+  {
+    "id": "servet_03",
+    "ana_baslik": "Servetifünun (Edebiyat-ı Cedide) Dönemi",
+    "alt_baslik": "Dönemin Bağımsız Sanatçıları",
+    "konu_ozeti": "Servetifünun topluluğuyla aynı yıllarda yaşamalarına rağmen dil, sanat anlayışı ve konu seçimi bakımından bu topluluğa katılmayan iki büyük bağımsız sanatçı vardır: Hüseyin Rahmi Gürpınar ve Ahmet Rasim. Her ikisi de 'sanat toplum içindir' anlayışını benimsemiş, Ahmet Mithat Efendi geleneğini sürdürerek sade bir İstanbul Türkçesi kullanmıştır. Hüseyin Rahmi, natüralizm akımının Türk edebiyatındaki en güçlü temsilcisi olarak İstanbul'un kenar mahallelerini, batıl inançları, yanlış Batılılaşmayı ve aile yaşamını mizahi dille işlemiştir ('sokağı edebiyata taşıyan yazar'). Ahmet Rasim ise gazete çevresinde gelişen fıkra, sohbet, anı ve gezi yazısı türlerinin en üretken ustalarından biri olmuştur.",
+    "anahtar_yazar_eser": [
+      "Hüseyin Rahmi Gürpınar - Şık, Şıpsevdi, Mürebbiye, Gulyabani, Kuyruklu Yıldız Altında Bir İzdivaç, Nimetşinas",
+      "Ahmet Rasim - Şehir Mektupları (fıkra), Eşkâl-i Zaman, Falaka (anı), Gülüp Ağladıklarım, Ramazan Sohbetleri"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Hüseyin Rahmi Gürpınar romanlarında mahalle konuşmalarını, şive taklitlerini ve günlük hayatı canlı biçimde aktarır.",
+      "Şıpsevdi romanındaki Meftun Bey, yanlış Batılılaşmanın ve alafranga özentiliğinin ünlü bir tipidir.",
+      "Ahmet Rasim'in Falaka adlı eseri kendi çocukluk ve okul anılarını anlattığı ünlü anı kitabıdır.",
+      "İki sanatçı da Servetifünuncuların ağır tamlamalı dilini ve salon edebiyatını benimsememiştir."
+    ]
+  },
+  {
+    "id": "fecriati_01",
+    "ana_baslik": "Fecriati Topluluğu",
+    "alt_baslik": "Bildiri, Özellikler, Ahmet Haşim ve Diğer Temsilciler",
+    "konu_ozeti": "1909 yılında kurulan Fecriati (Geleceğin Şafağı), Türk edebiyatında bir edebî bildiri (beyanname) yayımlayan ilk topluluktur. 'Sanat şahsi ve muhteremdir' (kişisel ve saygıya değerdir) ilkesini benimsemişlerdir. Servetifünun'a tepki olarak ortaya çıkmalarına rağmen dil, ağır tamlamalar, aruz ölçüsü ve bireysel konular bakımından onun bir devamı olmaktan öteye gidememişler ve kısa sürede (1912'de) dağılmışlardır. Topluluğun dağılmasına rağmen ilkelerine ömrünün sonuna kadar sadık kalan tek büyük şair Ahmet Haşim'dir. Şiirlerinde sembolizm ve empresyonizm etkili olmuş; anlam açıklığını reddederek musikiye, hayale ve akşam/gün batımı imgelerine yaslanmıştır.",
+    "anahtar_yazar_eser": [
+      "Ahmet Haşim - Göl Saatleri, Piyale (şiir); Bize Göre, Gurebahane-i Laklakan (fıkra-sohbet), Frankfurt Seyahatnamesi (gezi)",
+      "Emin Bülent Serdaroğlu - Kin (Victor Hugo'nun 'Mavi Gözlü Yunan Çocuğu'na cevap niteliğindeki şiir)",
+      "Tahsin Nahit - Ruh-ı Bîkayd (şiir); Refik Halit Karay ve Yakup Kadri (daha sonra Millî Edebiyat'a geçmişlerdir)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Ahmet Haşim'in 'Piyale' önsözündeki 'Şiirde anlam aramak, eti için bülbülü öldürmeye benzer' görüşü saf sembolist poetikasıdır.",
+      "Ahmet Haşim bütün şiirlerini aruz ölçüsüyle yazmış, heceyi 'köylü vezni' olarak nitelendirmiştir.",
+      "O Belde ve Merdiven şairin en bilinen sembolist-empresyonist şiirleridir.",
+      "Fecriati Türk edebiyatında bildiri yayımlayan ilk topluluk olması yönüyle sınavlarda sıkça sorulur."
+    ]
+  },
+  {
+    "id": "milli_01",
+    "ana_baslik": "Millî Edebiyat Dönemi",
+    "alt_baslik": "Genç Kalemler, Yeni Lisan, Beş Hececiler ve Bağımsız Şairler",
+    "konu_ozeti": "Millî Edebiyat dönemi 1911'de Selanik'te çıkan Genç Kalemler dergisinde Ömer Seyfettin'in imzasız yayımladığı 'Yeni Lisan' makalesiyle başlar. Ziya Gökalp, Ali Canip Yöntem ve Ömer Seyfettin öncülüğündeki bu harekette Türkçedeki Arapça-Farsça kurallı tamlamaların atılması, konuşma dilinin (İstanbul Türkçesi) yazı dili olması ve şiirde hece ölçüsünün benimsenmesi savunulmuştur. Bu dönemde Ziya Gökalp Türkçülük fikrini sistemleştirirken Beş Hececiler (Faruk Nafiz Çamlıbel, Orhan Seyfi Orhon, Yusuf Ziya Ortaç, Enis Behiç Koryürek, Halit Fahri Ozansoy) memleket sevgisi ve Anadolu insanını hece ölçüsüyle işlemiştir. Aynı yılların iki büyük bağımsız şairi ise İslamcı görüşle manzum hikâyeler yazan Mehmet Akif Ersoy ile 'öz şiir' ve aruzun büyük ustası Yahya Kemal Beyatlı'dır.",
+    "anahtar_yazar_eser": [
+      "Ziya Gökalp - Türkçülüğün Esasları (düşünce), Kızıl Elma, Yeni Hayat, Altın Işık (şiir)",
+      "Faruk Nafiz Çamlıbel - Han Duvarları, Çoban Çeşmesi, Dinle Neyden; Sanat (memleketçi poetika)",
+      "Mehmet Akif Ersoy - Safahat (7 kitaptan oluşan külliyat; Küfe, Seyfi Baba, Çanakkale Şehitlerine, İstiklal Marşı)",
+      "Yahya Kemal Beyatlı - Kendi Gök Kubbemiz, Eski Şiirin Rüzgârıyla (Ok şiiri dışında tümü aruz), Aziz İstanbul, Eğil Dağlar"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Mehmet Akif Ersoy'un İstiklal Marşı, Safahat adlı kitabında yer almaz; şair onu Türk milletine armağan etmiştir.",
+      "Yahya Kemal 'Ok' şiiri dışındaki bütün şiirlerini aruz ölçüsüyle yazmış, 'neoklasik' çizgiyi ve parnasizmi sürdürmüştür.",
+      "Faruk Nafiz'in 'Sanat' şiiri Millî Edebiyat ve memleket edebiyatının bildirisi niteliğindedir.",
+      "Mehmet Emin Yurdakul, 'Cenge Giderken' şiiriyle 'Ben bir Türküm' diyerek Millî Edebiyat'ın öncüsü (Millî Şair) olmuştur."
+    ]
+  },
+  {
+    "id": "milli_02",
+    "ana_baslik": "Millî Edebiyat Dönemi",
+    "alt_baslik": "Roman, Hikâye ve Tiyatro",
+    "konu_ozeti": "Millî Edebiyat nesrinde İstanbul dışına çıkılarak ilk kez geniş ve gerçekçi biçimde Anadolu, köy yaşamı, Kurtuluş Savaşı ve toplumsal değişim işlenmiştir. Ömer Seyfettin, Türk edebiyatında Maupassant tarzı (olay) hikâyeciliğinin en büyük ustasıdır. Halide Edip Adıvar Kurtuluş Savaşı yıllarını ve güçlü kadın karakterleri; Yakup Kadri Karaosmanoğlu Tanzimat'tan Cumhuriyet'e Türk toplumundaki kuşak çatışmasını ve aydın-halk kopukluğunu; Reşat Nuri Güntekin Anadolu'yu iyimser ve insancıl bir bakışla; Refik Halit Karay ise mizah, sürgün ve güçlü gözlemiyle öne çıkmıştır. Tiyatroda ise Darülbedayi'nin (1914) kurulması önemli bir dönüm noktasıdır.",
+    "anahtar_yazar_eser": [
+      "Ömer Seyfettin - Kaşağı, Forsa, Yüksek Ökçeler, Başını Vermeyen Şehit, Bomba, Pembe İncili Kaftan (olay hikâyesi)",
+      "Halide Edip Adıvar - Ateşten Gömlek (ilk Kurtuluş Savaşı romanı), Vurun Kahpeye, Sinekli Bakkal, Handan",
+      "Yakup Kadri Karaosmanoğlu - Yaban (aydın-köylü çatışması), Kiralık Konak, Nur Baba, Sodom ve Gomore, Ankara",
+      "Reşat Nuri Güntekin - Çalıkuşu (Feride), Yaprak Dökümü, Yeşil Gece, Acımak, Anadolu Notları (gezi)",
+      "Refik Halit Karay - Memleket Hikâyeleri, Gurbet Hikâyeleri (sürgün gözlemleri), İstanbul'un İçyüzü, Sürgün"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Halide Edip'in 'Ateşten Gömlek' romanı Kurtuluş Savaşı'nı doğrudan işleyen ilk romandır.",
+      "Yakup Kadri'nin Yaban romanındaki Ahmet Celal karakteri, aydın-halk uçurumunun simgesidir.",
+      "Refik Halit Karay 'Kirpi' takma adıyla yazdığı mizahi-eleştirel yazılarını 'Kirpinin Dedikleri'nde toplamıştır.",
+      "Tiyatroda Musahipzade Celal Osmanlı yaşamını hicveden (Fermanlı Deli Hazretleri), İbnürrefik Ahmet Nuri Sekizinci ise aile komedileriyle ünlüdür."
+    ]
+  },
+  {
+    "id": "cumhuriyet_01",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Öz (Saf) Şiir ve Yedi Meşaleciler",
+    "konu_ozeti": "Cumhuriyet döneminde öz (saf) şiir anlayışı, Paul Valéry ve Ahmet Haşim çizgisinden beslenerek şiiri her türlü ideolojiden ve öğreticilikten uzak, yalnızca estetik zevk ve musiki amacıyla kurmayı hedefler. Biçim kusursuzluğu, imge, kapalı anlam ve bireysel temalar (ölüm, yalnızlık, zaman, rüya) esastır. 1928'de 'Canlılık, samimiyet ve daima yenilik' ilkesiyle bir araya gelen Yedi Meşaleciler ise Cumhuriyet döneminin ilk edebî topluluğudur; Beş Hececiler'i tekdüzelikle eleştirmişler, ancak şiirde kalıcı büyük bir kırılma yaratamamışlardır. Topluluğun tek öykücüsü Kenan Hulusi Koray'dır.",
+    "anahtar_yazar_eser": [
+      "Necip Fazıl Kısakürek - Çile, Kaldırımlar, Örümcek Ağı (metafizik ürperti, mistisizm); Bir Adam Yaratmak (tiyatro)",
+      "Ahmet Hamdi Tanpınar - Bursa'da Zaman, Ne İçindeyim Zamanın (zaman, rüya, musiki, bilinçaltı)",
+      "Cahit Sıtkı Tarancı - Otuz Beş Yaş, Düş'ten Güzel, Ömrümde Sükût (ölüm korkusu ve yaşama sevinci)",
+      "Ahmet Muhip Dıranas - Fahriye Abla, Olvido, Kar; Asaf Halet Çelebi - Om Mani Padme Hum (sezgici, doğu mistisizmi)",
+      "Yedi Meşaleciler - Ziya Osman Saba (Sebil ve Güvercinler), Sabri Esat Siyavuşgil, Yaşar Nabi Nayır, Vasfi Mahir Kocatürk, Cevdet Kudret Solok, Muammer Lütfi Bahşi, Kenan Hulusi Koray"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Yedi Meşaleciler'in şairleri dışında tek düzyazı/hikâye ustası Kenan Hulusi Koray'dır (korku hikâyeleri).",
+      "Ziya Osman Saba 'ev ve aile' sevgisi, geçip giden zamana bağlılık ile topluluğun en sadık şairi olmuştur.",
+      "Cahit Sıtkı'nın 'Otuz Beş Yaş'ı ve Ahmet Hamdi Tanpınar'ın 'Bursa'da Zaman'ı öz şiirin simge örnekleridir.",
+      "Öz şiirciler serbest şiirden çok hece ölçüsüne ve biçim mükemmelliğine bağlı kalmışlardır."
+    ]
+  },
+  {
+    "id": "cumhuriyet_02",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Toplumcu Gerçekçi Şiir ve Millî Edebiyat Zevkini Sürdürenler",
+    "konu_ozeti": "Toplumcu gerçekçi (serbest nazım) şiir, Nazım Hikmet öncülüğünde 1920'lerin sonundan itibaren gelişmiştir. Marksist dünya görüşü, işçi-köylü hakları, sömürü karşıtlığı, özgürlük ve gelecek umudu öne çıkar; fütürizm ve Mayakovski etkisiyle basamaklı serbest dizeler, dinamik ritim ve yüksek hitabet üslubu kullanılır. Buna karşılık Millî Edebiyat zevk ve anlayışını sürdüren şairler hece ölçüsüne, arı Türkçeye, yurt güzelliklerine ve tarihî kahramanlıklara bağlı kalmışlardır. Bu çizgi 1923 sonrası Anadolu'yu, vatan sevgisini ve halk kültürünü coşkulu veya lirik bir dille işlemiştir.",
+    "anahtar_yazar_eser": [
+      "Nazım Hikmet - 835 Satır, Memleketimden İnsan Manzaraları, Kuvâyi Milliye Destanı, Makinalaşmak",
+      "Diğer Toplumcu Gerçekçiler - Ercüment Behzat Lav, Hasan İzzettin Dinamo, Rıfat Ilgaz, Ahmed Arif (Hasretinden Prangalar Eskittim), Attilâ İlhan",
+      "Arif Nihat Asya - Bir Bayrak Rüzgâr Bekliyor, Fetih Marşı ('Bayrak Şairi')",
+      "Ahmet Kutsi Tecer - Orda Bir Köy Var Uzakta (Âşık Veysel'i edebiyata kazandırdı); Orhan Şaik Gökyay - Bu Vatan Kimin",
+      "Kemalettin Kamu - Gurbet Şairi; Behçet Kemal Çağlar, Ömer Bedrettin Uşaklı, Necmettin Halil Onan (Bir Yolcuya)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Toplumcu şiirde 'hitabet, serbest nazım, basamaklı dize ve sınıf bilinci' belirleyici ipuçlarıdır.",
+      "Millî Edebiyat zevkini sürdürenler ise genellikle hece ölçüsünü ve 'memleket/vatan/tarih' temasını terk etmez.",
+      "Ahmed Arif Anadolu insanının direncini ve Doğu'nun acılarını türkü tadında lirik bir toplumcu dille işlemiştir.",
+      "Ahmet Kutsi Tecer'in Koçyiğit Köroğlu ve Köşebaşı önemli tiyatro eserleridir."
+    ]
+  },
+  {
+    "id": "cumhuriyet_03",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Garip (I. Yeni) Hareketi ve Maviciler",
+    "konu_ozeti": "1941'de Orhan Veli Kanık, Melih Cevdet Anday ve Oktay Rifat'ın ortaklaşa yayımladıkları 'Garip' adlı kitap ve önsözüyle başlayan I. Yeni hareketi, Türk şiirinde o güne dek kutsal sayılan ölçü, kafiye, nazım biçimi ve edebî sanatlara kesin biçimde karşı çıkmıştır. Amaçları şiiri seçkinlerin tekelinden kurtarıp sıradan insanın günlük yaşamına, sokağa ve nükte/ironiye açmaktır. 'Yazık oldu Süleyman Efendi'ye' dizesiyle simgeleşen bu akımda şairanelik dışlanır. 1950'lerin başında 'Mavi' dergisi etrafında toplanan Maviciler (Attilâ İlhan, Ferit Edgü, Ahmet Oktay, Demirtaş Ceyhun) ise Garip'in aşırı basitliğine ve şiirde imge yokluğuna tepki göstermiş, 'sosyal realizm' kavramını ve zengin, coşkulu bir dili savunmuşlardır.",
+    "anahtar_yazar_eser": [
+      "Orhan Veli Kanık - Garip, Vazgeçemediğim, Destan Gibi, Yenisi, Karşı (sokaktaki insan, ironi, yaşama sevinci)",
+      "Melih Cevdet Anday - Rahatı Kaçan Ağaç, Telgrafhane, Kolları Bağlı Odysseus (düşünce ve mitolojiye yöneliş)",
+      "Oktay Rifat - Yaşayıp Ölmek, Aşk ve Avarelik Üstüne Şiirler, Perçemli Sokak (sonradan İkinci Yeni'ye geçiş)",
+      "Attilâ İlhan - Duvar, Sisler Bulvarı, Ben Sana Mecburum, Yağmur Kaçağı (Mavi hareketi, toplumcu-romantik dil)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Garipçiler ölçü, kafiye ve edebî sanatları reddetmiş; 'sürrealizm'in bilinçaltı ve çocukça saflık ögelerinden yararlanmışlardır.",
+      "Maviciler, Garipçilere karşı 'şairaneliği ve toplumsal duyarlılığı' yeniden savunan ara köprü topluluktur.",
+      "Attilâ İlhan'ın 'Üçüncü Şahsın Şiiri' ve 'Ben Sana Mecburum' sinematografik ve coşkulu imge kullanımıyla tanınır.",
+      "Oktay Rifat, 'Perçemli Sokak' adlı eseriyle Garip çizgisinden koparak İkinci Yeni'ye yaklaşmıştır."
+    ]
+  },
+  {
+    "id": "cumhuriyet_04",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "İkinci Yeni Şiiri ve Hisarcılar",
+    "konu_ozeti": "1950'lerin ortalarında Garip'in basitliğine ve sıradanlığına tepki olarak doğan İkinci Yeni, bir bildiri etrafında toplanmamış ortak bir eğilimdir. Anlam kapalılığı (soyutlama), alışılmamış bağdaştırmalar, söz diziminin bilinçli biçimde bozulması, çağrışım zenginliği ve sürrealist bilinçaltı öne çıkar; şiir halktan uzaklaşıp aydın ve bireyci bir kimliğe bürünmüştür. Aynı yıllarda 'Hisar' dergisi etrafında toplanan Hisarcılar (Munis Faik Ozansoy, Mehmet Çınarlı, İlhan Geçer, Gültekin Samanoğlu, Yavuz Bülent Bakiler) ise geleneğe yaslanan, yaşayan Türkçeyi savunan, sanatın ideolojiye alet edilmemesini ve 'sanatçının bağımsız olması' gerektiğini ileri süren ılımlı bir çizgi izlemişlerdir.",
+    "anahtar_yazar_eser": [
+      "Cemal Süreya - Üvercinka, Göçebe, Beni Öp Sonra Doğur Beni, Sevda Sözleri (erotik-ironik ve folklorik çağrışımlar)",
+      "Turgut Uyar - Dünyanın En Güzel Arabistanı, Tütünler Islak, Büyük Saat (düzyazıya yakın uzun dizeler)",
+      "Edip Cansever - Yerçekimli Karanfil, Umutsuzlar Parkı, Tragedyalar (diyalog ve tiyatro tekniği, varoluşçuluk)",
+      "Ece Ayhan - Kınar Hanımın Denizleri, Bakışsız Bir Kedi Kara (sivil şiir, sert ve aykırı imgeler)",
+      "Sezai Karakoç - Körfez, Şahdamar, Hızırla Kırk Saat, Monna Rosa (İslamî metafizik ve diriliş); İlhan Berk - Galile Denizi"
+    ],
+    "ayirt_edici_ipuclari": [
+      "İkinci Yeni'de 'anlam için değil, anlamın yarattığı etki ve imge için' şiir yazılır; sözcüklerin yeri ve biçimi bozulur.",
+      "Cemal Süreya 'Şapkam Dolu Çiçekle'de şiir görüşünü anlatmış, 'Üvercinka' (güvercin+kanat) gibi özgün türetmeler yapmıştır.",
+      "Hisarcıların temel ilkeleri: Sanatçı bağımsız olmalıdır, dil yaşayan Türkçe olmalıdır, sanat millî olmalı ve yenilik gelenekten kopmamalıdır.",
+      "Bağımsız güçlü şairlerden Fazıl Hüsnü Dağlarca (Çocuk ve Allah, Üç Şehitler Destanı) ve Behçet Necatigil (Evler Şairi) hiçbir topluluğa girmemiştir."
+    ]
+  },
+  {
+    "id": "cumhuriyet_05",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Toplumcu Gerçekçi Roman ve Hikâye",
+    "konu_ozeti": "Toplumcu gerçekçi roman ve hikâye, 1930'lardan itibaren (özellikle 1950-1980 arası Köy Enstitülü yazarlarla) büyük bir atılım yapmıştır. Ağalık sistemi, köylü-toprak kavgası, kan davaları, köy gerçeği, büyük şehre göç, fabrika işçilerinin sömürüsü ve yoksulluk gibi sorunlar 'tezli' ve eleştirel bir bakışla işlenir. Şive taklitleri, canlı diyaloglar ve Anadolu coğrafyasının sert gerçekliği belirgindir. Sadri Ertem ve Sabahattin Ali'nin öncülüğünü yaptığı bu çizgi; Yaşar Kemal, Orhan Kemal, Kemal Tahir, Fakir Baykurt ve Aziz Nesin ile en güçlü eserlerini vermiştir.",
+    "anahtar_yazar_eser": [
+      "Sabahattin Ali - Kuyucaklı Yusuf, Kürk Mantolu Madonna, İçimizdeki Şeytan, Değirmen, Kağnı (öykü)",
+      "Yaşar Kemal - İnce Memed (4 cilt), Yer Demir Gök Bakır, Teneke, Ağrıdağı Efsanesi (Çukurova ve epik-şiirsel dil)",
+      "Orhan Kemal - Bereketli Topraklar Üzerinde, Baba Evi, Avare Yıllar, Murtaza, Ekmek Kavgası (işçi ve göçmen)",
+      "Kemal Tahir - Devlet Ana, Yorgun Savaşçı, Rahmet Yolları Kesti, Esir Şehrin İnsanları (tarihî ve sosyolojik tez)",
+      "Fakir Baykurt - Yılanların Öcü, Tırpan; Sadri Ertem - Çıkrıklar Durunca; Aziz Nesin - Zübük, Gol Kralı (toplumsal mizah)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Sabahattin Ali'nin 'Kuyucaklı Yusuf'u toplumcu gerçekçi romanın erken dönem başyapıtlarındandır.",
+      "Yaşar Kemal Çukurova'yı ve Toros efsanelerini şiirsel bir üslupla; Orhan Kemal ise fabrika işçilerini ve kenar mahalleleri sade, hızlı diyaloglarla anlatır.",
+      "Kemal Tahir, Osmanlı'nın Batı'dan farklı toplumsal yapısına vurgu yapan 'tarih tezli' romanlarıyla ayrılır.",
+      "Samim Kocagöz (Kalpaklılar), Necati Cumalı (Tütün Zamanı) ve Tarık Dursun K. bu çizginin diğer önemli temsilcileridir."
+    ]
+  },
+  {
+    "id": "cumhuriyet_06",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Millî-Dinî Duyarlılık ve Bireyin İç Dünyasını Esas Alan Roman-Hikâye",
+    "konu_ozeti": "Millî ve dinî duyarlılığı yansıtan yazarlar, Kurtuluş Savaşı'nı, Türk tarihini, ahlaki değerleri ve Doğu-Batı çatışmasını millî bilinç ekseninde işlemişlerdir. Bireyin iç dünyasını esas alan yazarlar ise toplumsal kavgadan çok insanın ruhsal çalkantılarına, yalnızlığına, bilinçaltına, zaman algısına ve Doğu-Batı ikileminin bireyde yarattığı bunalıma odaklanmışlardır. Psikolojik tahlil, iç monolog ve şiirsel anlatım bu grupta temel araçlardır. Peyami Safa, Ahmet Hamdi Tanpınar, Tarık Buğra, Abdülhak Şinasi Hisar ve Memduh Şevket Esendal bu çizginin başlıca ustalarıdır.",
+    "anahtar_yazar_eser": [
+      "Peyami Safa - Dokuzuncu Hariciye Koğuşu (otobiyografik psikolojik roman), Fatih-Harbiye, Yalnızız, Matmazel Noraliya'nın Koltuğu",
+      "Ahmet Hamdi Tanpınar - Huzur (Mümtaz-Nuran, Doğu-Batı ve musiki), Saatleri Ayarlama Enstitüsü (ironik eleştiri)",
+      "Tarık Buğra - Küçük Ağa (Kurtuluş Savaşı'na kasaba halkının bakışı), Osmancık, Firavun İmanı, İbiş'in Rüyası",
+      "Sait Faik Abasıyanık - Semaver, Sarnıç, Lüzumsuz Adam, Alemdağ'da Var Bir Yılan (Çehov tarzı durum hikâyesi)",
+      "Memduh Şevket Esendal - Ayaşlı ve Kiracıları, Otlakçı, Mendil Altında (durum hikâyesinin ilk büyük ustası)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Türk edebiyatında durum (kesit/Çehov tarzı) hikâyesinin öncüleri Memduh Şevket Esendal ve Sait Faik Abasıyanık'tır.",
+      "Peyami Safa'nın 'Dokuzuncu Hariciye Koğuşu' hasta bir gencin iç dünyasını ve ruhsal değişimini inceleyen şaheserdir.",
+      "Sait Faik'te 'Bir insanı sevmekle başlar her şey' anlayışı ve İstanbul adaları-balıkçılar ekseni hâkimdir.",
+      "Samiha Ayverdi (İbrahim Efendi Konağı), Mustafa Necati Sepetçioğlu (Kilit, Anahtar) ve Mustafa Kutlu (Uzun Hikâye) millî-dinî duyarlılığın önemli isimleridir."
+    ]
+  },
+  {
+    "id": "cumhuriyet_07",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Modernist ve Postmodernist Roman ve Hikâye",
+    "konu_ozeti": "1950'lerden sonra güçlenen modernist ve 1970'lerden sonra belirginleşen postmodernist anlatı, geleneksel serim-düğüm-çözüm kurgusunu ve neden-sonuç ilişkilerini kırar. Modernist eserlerde yabancılaşma, bunalım, yalnızlık ve toplumla uyumsuzluk işlenir; bilinç akışı, iç konuşma ve geriye dönüş (flashback) teknikleri kullanılır. Postmodernist eserlerde ise gerçeklik ile kurmaca arasındaki sınır silinir; yazarın okurla konuşup romanın yazılma sürecini gösterdiği 'üstkurmaca', başka metinlerden alıntı/gönderme yapılan 'metinlerarasılık', parodi ve pastiş gibi teknikler öne çıkar.",
+    "anahtar_yazar_eser": [
+      "Yusuf Atılgan - Aylak Adam (C.), Anayurt Oteli (Zebercet; yalnızlık ve yabancılaşma)",
+      "Oğuz Atay - Tutunamayanlar (Selim Işık-Turgut Özben; ilk büyük postmodern roman), Tehlikeli Oyunlar, Bir Bilim Adamının Romanı",
+      "Orhan Pamuk - Kara Kitap, Benim Adım Kırmızı, Cevdet Bey ve Oğulları, Kar (Nobel Ödüllü, postmodern kurgu)",
+      "Adalet Ağaoğlu - Ölmeye Yatmak (Dar Zamanlar üçlemesi), Fikrimin İnce Gülü; Latife Tekin - Sevgili Arsız Ölüm (büyülü gerçekçilik)",
+      "İhsan Oktay Anar - Puslu Kıtalar Atlası; Bilge Karasu - Gece; Ferit Edgü - Hakkâri'de Bir Mevsim"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Oğuz Atay'ın 'Tutunamayanlar'ı Türk edebiyatında postmodernizmin ilk ve en kapsamlı başyapıtı kabul edilir.",
+      "Yusuf Atılgan'ın 'Anayurt Oteli'ndeki Zebercet ve 'Aylak Adam'daki C. varoluşçu yabancılaşmanın en tipik örnekleridir.",
+      "Bilge Karasu ve Ferit Edgü 'küçürek (minimal) hikâye' türünün de önde gelen temsilcileridir.",
+      "Modernizmde 'anlatı teknikleri ve bireyin bunalımı', postmodernizmde buna ek olarak 'oyun, üstkurmaca ve metinlerarasılık' ayırıcı anahtardır."
+    ]
+  },
+  {
+    "id": "cumhuriyet_08",
+    "ana_baslik": "Cumhuriyet Dönemi Türk Edebiyatı",
+    "alt_baslik": "Cumhuriyet Dönemi Tiyatro ve Öğretici Metinler",
+    "konu_ozeti": "Cumhuriyet döneminde tiyatro, devlet ve şehir tiyatrolarının kurulmasıyla kurumsallaşmış; tarih, mitoloji, köy ve gecekondu sorunları, kuşak çatışmaları ve epik tiyatro örnekleri verilmiştir. Haldun Taner, Türk edebiyatında ilk epik tiyatro örneği olan 'Keşanlı Ali Destanı' ile çığır açmıştır. Öğretici metinlerde ise deneme, eleştiri, fıkra, edebiyat tarihi ve gezi yazısı türlerinde usta isimler yetişmiştir. Özellikle Nurullah Ataç devrik cümleleri, öz Türkçe savunusu ve izlenimci eleştirileriyle Cumhuriyet denemesinin simgesidir; Cemil Meriç ise Doğu-Batı düşüncesi ve okuma tutkusunu yoğun kültür birikimiyle işlemiştir.",
+    "anahtar_yazar_eser": [
+      "Haldun Taner - Keşanlı Ali Destanı (ilk epik tiyatro), Gözlerimi Kaparım Vazifemi Yaparım; Şişhane'ye Yağmur Yağıyordu (öykü)",
+      "Turan Oflazoğlu - Deli İbrahim, IV. Murat, Genç Osman (tarihî dram); Güngör Dilmen - Canlı Maymun Lokantası (absürd), Midas'ın Kulakları",
+      "Recep Bilginer - İsyancılar; Refik Erduran - Cengiz Han'ın Bisikleti; Orhan Asena - Tanrılar ve İnsanlar (Gılgamış)",
+      "Nurullah Ataç - Günlerin Getirdiği, Karalama Defteri, Sözden Söze (deneme ve öz Türkçe eleştiri)",
+      "Cemil Meriç - Bu Ülke, Mağaradakiler; Suut Kemal Yetkin - Günlerin Götürdüğü; Sabahattin Eyüboğlu - Mavi ve Kara"
+    ],
+    "ayirt_edici_ipuclari": [
+      "Türk edebiyatında ilk epik tiyatro Haldun Taner'in Keşanlı Ali Destanı'dır (Bertolt Brecht etkisinde).",
+      "İlk absürd (saçma) tiyatro örneği Güngör Dilmen'in Canlı Maymun Lokantası kabul edilir.",
+      "Nurullah Ataç denemelerinde devrik cümle kullanımı ve hiç yabancı sözcük kullanmama çabasıyla (öz Türkçe) ayırt edilir.",
+      "Fuat Köprülü (Türk Edebiyatında İlk Mutasavvıflar) ve Ahmet Hamdi Tanpınar (19. Asır Türk Edebiyatı Tarihi) edebiyat tarihçiliğinin devleridir."
+    ]
+  },
+  {
+    "id": "dunya_01",
+    "ana_baslik": "Dünya Edebiyatı",
+    "alt_baslik": "Klasikler, İlkler ve Önemli Yazar-Eserler",
+    "konu_ozeti": "Dünya edebiyatı, Batı ve Doğu uygarlıklarının ortak mirasını oluşturan destanlar, antik Yunan-Latin klasikleri ve modern roman-tiyatro başyapıtlarından oluşur. Homeros'un İlyada ve Odysseia destanları Batı edebiyatının temelidir. Rönesans'la birlikte Cervantes'in yazdığı Don Kişot, dünya edebiyatının ilk modern romanı sayılır; Boccaccio'nun Decameron'u ise ilk modern hikâye (öykü) örneğidir. Shakespeare tiyatroda, Tolstoy ve Dostoyevski Rus realizminde, Balzac, Flaubert ve Victor Hugo Fransız edebiyatında, Dante ve Goethe ise Avrupa şiirinde belirleyici dönüm noktalarıdır.",
+    "anahtar_yazar_eser": [
+      "Antik Dönem - Homeros (İlyada, Odysseia), Sofokles (Kral Oidipus, Antigone), Ezop (fabl), Firdevsi (Şehname)",
+      "İtalyan ve İspanyol Edebiyatı - Dante (İlahi Komedya), Boccaccio (Decameron - ilk hikâye), Cervantes (Don Kişot - ilk modern roman)",
+      "İngiliz ve Alman Edebiyatı - Shakespeare (Hamlet, Romeo ve Juliet, Macbeth), Goethe (Faust, Genç Werther'in Acıları), Kafka (Dönüşüm, Dava)",
+      "Fransız ve Rus Edebiyatı - Victor Hugo (Sefiller), Balzac (Goriot Baba), Flaubert (Madame Bovary), Tolstoy (Savaş ve Barış, Anna Karenina), Dostoyevski (Suç ve Ceza), Gogol (Palto, Ölü Canlar)"
+    ],
+    "ayirt_edici_ipuclari": [
+      "İlk modern roman Cervantes'in Don Kişot'u; ilk hikâye Boccaccio'nun Decameron'udur.",
+      "Doğu edebiyatında ilk büyük fabl derlemesi Beydeba'nın Kelile ve Dimne'sidir.",
+      "Gogol'ün 'Hepimiz Gogol'ün Palto'sundan çıktık' sözüyle anılan Palto eseri Rus gerçekçiliğinin temel taşıdır.",
+      "Mevlana ve Şeyh Sadi (Bostan, Gülistan) ile Ömer Hayyam (rubailer) Doğu-İslam edebiyatının evrensel isimleridir."
+    ]
+  },
+  {
+    "id": "ilkler_01",
+    "ana_baslik": "AYT'de Sık Geçen İlkler ve Özet Bilgiler",
+    "alt_baslik": "Türk Edebiyatında Kritik İlkler Dizini",
+    "konu_ozeti": "ÖSYM AYT Türk Dili ve Edebiyatı sınavlarında dönemler arası geçişleri ölçmek için edebiyatımızdaki 'ilkler' sıkça soru köklerinde yer alır. Bu ilklerin doğru eşleştirilmesi hem doğrudan bilgi sorularını hem de yazar-eser eleme sorularını hızla çözmeyi sağlar. Özellikle Tanzimat dönemi (çeviri, yerli, edebî, tarihî, realist, psikolojik, köy romanı ve ilk tiyatrolar) ile Geçiş Dönemi eserleri sınavlarda en yüksek soru yoğunluğuna sahip alanlardır. Her 'ilk' eserin yazarının ve ait olduğu edebî dönemin birlikte bilinmesi kritik önem taşır.",
+    "anahtar_yazar_eser": [
+      "İlk Siyasetname, Mesnevi, Aruzlu Eser - Yusuf Has Hacip - Kutadgu Bilig; İlk Sözlük - Kaşgarlı Mahmut - Divanü Lügati't-Türk",
+      "İlk Fabl/Hiciv Mesnevisi - Şeyhi - Harname; İlk Gezi Yazısı - Seydi Ali Reis - Mir'atü'l-Memalik; İlk Hiciv Mektubu - Fuzuli - Şikâyetname",
+      "İlk Yerli Tiyatro - Şinasi - Şair Evlenmesi; Sahnelenen İlk Tiyatro - Namık Kemal - Vatan yahut Silistre",
+      "İlk Psikolojik Roman - Mehmet Rauf - Eylül (deneme: Nabizade Nazım - Zehra); İlk Realist Roman - Recaizade Mahmut Ekrem - Araba Sevdası",
+      "İlk Köy Romanı - Nabizade Nazım - Karabibik; İlk Modern Hikâye - Samipaşazade Sezai - Küçük Şeyler; İlk Postmodern Roman - Oğuz Atay - Tutunamayanlar"
+    ],
+    "ayirt_edici_ipuclari": [
+      "İlk çeviri roman Telemak (Yusuf Kâmil Paşa), ilk yerli roman Taaşşuk-ı Talat ve Fitnat (Şemsettin Sami), ilk edebî roman İntibah'tır (Namık Kemal).",
+      "İlk pastoral şiir Sahra (Abdülhak Hamit Tarhan), ilk köy şiiri Köylü Kızların Şarkısı'dır (Muallim Naci).",
+      "Türk edebiyatında ilk tezkire Ali Şir Nevai'nin Mecalisü'n-Nefais'i, Anadolu'daki ilk tezkire Sehi Bey'in Heşt Behişt'idir.",
+      "İlk bildiri yayımlayan edebî topluluk Fecriati, Cumhuriyet döneminin ilk edebî topluluğu Yedi Meşaleciler'dir."
+    ]
+  }
+]
